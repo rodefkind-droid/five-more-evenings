@@ -1,7 +1,7 @@
-const revision = "57bf33320336bf";
+const revision = "7b5302828ff537";
 const attemptId = new URL(self.location.href).searchParams.get("retry");
 const id = "five-more-" + revision + (attemptId ? "-" + attemptId : "");
-const files = ["./","./play.html","./manifest.webmanifest","./icon192.png","./icon512.png","./apple.png","./credits.txt","./assets/canopy-k-mHOsOK.webp","./assets/cover-BrmwAZy_.webp","./assets/films-BAF4vbEI.webp","./assets/furniture-DGFZ_v16.webp","./assets/icons-CMdOS8bd.webp","./assets/index-DUFrizyO.js","./assets/items-4mWnU1uW.webp","./assets/manrope-cyrillic-wght-normal-CxyjsQmI.woff2","./assets/manrope-extra-wght-normal-3zZWPSWo.woff2","./assets/manrope-latin-wght-normal-DJf-PKTH.woff2","./assets/pins0-Dp0N7lbt.webp","./assets/pins1-DFAplK_2.webp","./assets/pins2-C9QDS-As.webp","./assets/pins3-CgHaVyFc.webp","./assets/plaques-B3dlKVye.webp","./assets/scenes-CnhuEqFF.webp","./assets/stickers-NMiFq3Pr.webp","./assets/style-BKSfN10p.css","./assets/trees-GIdomv_i.webp","./assets/visions-DM9NzIxj.webp"];
+const files = ["./","./play.html","./night.html","./manifest.webmanifest","./icon192.png","./icon512.png","./apple.png","./credits.txt","./assets/canopy-k-mHOsOK.webp","./assets/cover-BrmwAZy_.webp","./assets/films-BAF4vbEI.webp","./assets/furniture-DGFZ_v16.webp","./assets/goods0-CqpWrG0N.webp","./assets/goods1-CRvIESB0.webp","./assets/goods2-CdtWVIRR.webp","./assets/goods3-CTVRxjbg.webp","./assets/goods4-B3V5SEtP.webp","./assets/goods5-e69YL30z.webp","./assets/goods6-BdV-jsoO.webp","./assets/icons-CMdOS8bd.webp","./assets/index-D54EG5DX.js","./assets/items-4mWnU1uW.webp","./assets/manrope-cyrillic-wght-normal-CxyjsQmI.woff2","./assets/manrope-extra-wght-normal-3zZWPSWo.woff2","./assets/manrope-latin-wght-normal-DJf-PKTH.woff2","./assets/pins0-Dp0N7lbt.webp","./assets/pins1-DFAplK_2.webp","./assets/pins2-C9QDS-As.webp","./assets/pins3-CgHaVyFc.webp","./assets/pins4-0rTYiFh_.webp","./assets/pins5-DHws-Kd_.webp","./assets/pins6-C_AnrtDh.webp","./assets/pins7-B-rCzXMR.webp","./assets/plaques-B3dlKVye.webp","./assets/scenes-CnhuEqFF.webp","./assets/stickers-NMiFq3Pr.webp","./assets/style-DRHhBtd1.css","./assets/trees-GIdomv_i.webp","./assets/visions-DM9NzIxj.webp","./assets/webgl-DuQWdkqs.js"];
 const scope = self.registration.scope;
 const local = (key) => new URL(key, scope).href;
 const index = local("./index.html");
@@ -34,14 +34,17 @@ async function store(cache, key) {
     const timeout = setTimeout(() => abort.abort(), 85000);
     try {
       const url = new URL(target);
-      if (!asset || pass) url.searchParams.set("v", revision);
+      // Reload the canonical entry first. WebKit may serve a previously
+      // visited document straight from memory even after a worker upgrade.
+      // A versioned fallback is useful only if the first response was stale.
+      if (pass) url.searchParams.set("v", revision);
       const response = await fetch(url, {
         signal: abort.signal,
         cache: asset && !pass ? "force-cache" : "reload",
       });
       if (response.status !== 200)
         throw Error("HTTP " + response.status + " " + key);
-      if (key === "./" || key === "./play.html") {
+      if (key === "./" || key === "./play.html" || key === "./night.html") {
         const content = await response.clone().text();
         if (!content.includes('name="release" content="' + revision + '"'))
           throw Error("Page has not updated yet");

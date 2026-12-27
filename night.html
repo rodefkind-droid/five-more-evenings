@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+  <head><meta name="release" content="7b5302828ff537"><link rel="preload" href="./assets/cover-BrmwAZy_.webp" as="image" type="image/webp" fetchpriority="high"><link rel="preload" href="./assets/plaques-B3dlKVye.webp" as="image" type="image/webp" fetchpriority="high"><meta name="build" content="5" />
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0c191a" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Пять минут" />
+    <title>Ещё пять минут</title>
+    <meta name="description" content="Пятый этаж, первые ключи и целый вечер впереди. Обустрой комнату, загляни к Сане, закажи ночной перекус и досними «Девятку». Игра для взрослых." />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon192.png" />
+    <link rel="apple-touch-icon" href="./apple.png" />
+    <script type="module" crossorigin src="./assets/index-D54EG5DX.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/webgl-DuQWdkqs.js">
+    <link rel="stylesheet" crossorigin href="./assets/style-DRHhBtd1.css">
+  </head>
+  <body data-mode="front">
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="0"
+      height="0"
+      style="position: absolute"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <defs>
+        <filter id="edgeInk" color-interpolation-filters="sRGB">
+          <feComponentTransfer>
+            <feFuncA type="linear" slope="4" intercept="-2.72" />
+          </feComponentTransfer>
+        </filter>
+      </defs>
+    </svg>
+    <section id="front" aria-label="Главное меню"></section>
+    <section id="story" aria-label="История переезда" hidden></section>
+    <section id="task" aria-label="Крупный план" hidden></section>
+    <section id="locate" aria-label="Поставить вещь" hidden></section>
+    <div id="enroute" role="status" hidden></div>
+    <main>
+      <header id="hud"></header>
+      <div id="set">
+        <canvas
+          id="world"
+          aria-label="Трёхмерная комната. Коснись пола, чтобы идти. Клавиши WASD и стрелки тоже двигают героя. Потяни, чтобы повернуть комнату."
+        ></canvas>
+        <div id="needs"></div>
+        <div class="tools" id="tools"></div>
+        <div id="stick" aria-hidden="true"><i></i></div>
+        <div id="loading">Поднимаю жалюзи…</div>
+      </div>
+      <footer>
+        <div id="hint"></div>
+        <nav></nav>
+      </footer>
+    </main>
+    <dialog aria-labelledby="title"><div id="sheet"></div></dialog>
+    <div aria-hidden="true" class="medalSheets">
+      <i class="pin series0"></i><i class="pin series1"></i
+      ><i class="pin series2"></i><i class="pin series3"></i>
+    </div>
+    <div id="notice" role="status"></div>
+    <input hidden type="file" id="load" accept=".json,.glb" />
+  </body>
+</html>
