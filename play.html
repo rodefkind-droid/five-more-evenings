@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ru">
-  <head><meta name="release" content="a999efe4376c23"><link rel="preload" href="./assets/cover-BrmwAZy_.webp" as="image" type="image/webp" fetchpriority="high"><link rel="preload" href="./assets/plaques-B3dlKVye.webp" as="image" type="image/webp" fetchpriority="high"><meta name="build" content="6" />
+  <head><meta name="release" content="8264083f3f83b3"><link rel="preload" href="./assets/cover-BrmwAZy_.webp" as="image" type="image/webp" fetchpriority="high"><link rel="preload" href="./assets/plaques-B3dlKVye.webp" as="image" type="image/webp" fetchpriority="high"><meta name="build" content="7" />
     <meta charset="utf-8" />
     <meta
       name="viewport"
@@ -10,14 +10,17 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Пять минут" />
     <title>Ещё пять минут</title>
-    <meta name="description" content="Пятый этаж, первые ключи и целый вечер впереди. Обустрой комнату, загляни к Сане, закажи ночной перекус и досними «Девятку». Игра для взрослых." />
+    <meta
+      name="description"
+      content="Пятый этаж, первые ключи и целый вечер впереди. Обустрой комнату, загляни к Сане, закажи ночной перекус и досними «Девятку». Игра для взрослых."
+    />
     <meta name="robots" content="noindex, nofollow" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./icon192.png" />
     <link rel="apple-touch-icon" href="./apple.png" />
-    <script type="module" crossorigin src="./assets/index-1AVEh7ck.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/webgl-4V3buMa2.js">
-    <link rel="stylesheet" crossorigin href="./assets/style-D0ChsS3W.css">
+    <script type="module" crossorigin src="./assets/index-i4LAs5lw.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/webgl-B4Kx3RbZ.js">
+    <link rel="stylesheet" crossorigin href="./assets/style-C9M-J1h9.css">
   </head>
   <body data-mode="front">
     <svg
@@ -49,12 +52,28 @@
           aria-label="Трёхмерная комната. Коснись пола, чтобы идти. Клавиши WASD и стрелки тоже двигают героя. Потяни, чтобы повернуть комнату."
         ></canvas>
         <div id="needs"></div>
+        <button
+          id="deckBtn"
+          data-do="music"
+          aria-label="Музыка. Открыть магнитофон"
+          aria-haspopup="dialog"
+        ></button>
         <div class="tools" id="tools"></div>
         <div id="stick" aria-hidden="true"><i></i></div>
         <div id="loading">Поднимаю жалюзи…</div>
       </div>
       <footer>
-        <div id="hint"></div>
+        <div id="roomLead">
+          <div id="hint"></div>
+          <button
+            type="button"
+            id="quick"
+            data-do="quick"
+            aria-haspopup="dialog"
+          >
+            <i aria-hidden="true"></i><span>КАЙФАНУТЬ</span>
+          </button>
+        </div>
         <nav></nav>
       </footer>
     </main>
