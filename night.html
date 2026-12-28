@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ru">
-  <head><meta name="release" content="8264083f3f83b3"><link rel="preload" href="./assets/cover-BrmwAZy_.webp" as="image" type="image/webp" fetchpriority="high"><link rel="preload" href="./assets/plaques-B3dlKVye.webp" as="image" type="image/webp" fetchpriority="high"><meta name="build" content="7" />
+  <head><meta name="release" content="54c2c463d0dd7a"><link rel="preload" href="./assets/cover-BrmwAZy_.webp" as="image" type="image/webp" fetchpriority="high"><link rel="preload" href="./assets/plaques-B3dlKVye.webp" as="image" type="image/webp" fetchpriority="high"><meta name="build" content="8" />
     <meta charset="utf-8" />
     <meta
       name="viewport"
@@ -18,9 +18,11 @@
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./icon192.png" />
     <link rel="apple-touch-icon" href="./apple.png" />
-    <script type="module" crossorigin src="./assets/index-i4LAs5lw.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/webgl-B4Kx3RbZ.js">
-    <link rel="stylesheet" crossorigin href="./assets/style-C9M-J1h9.css">
+    <script type="module" crossorigin src="./assets/index-db0VzMZU.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/webgl-CM7X1OHX.js">
+    <link rel="modulepreload" crossorigin href="./assets/script-DL8ObmyO.js">
+    <link rel="modulepreload" crossorigin href="./assets/actors--SaeE_eJ.js">
+    <link rel="stylesheet" crossorigin href="./assets/style-CEBb_PUP.css">
   </head>
   <body data-mode="front">
     <svg
@@ -52,13 +54,15 @@
           aria-label="Трёхмерная комната. Коснись пола, чтобы идти. Клавиши WASD и стрелки тоже двигают героя. Потяни, чтобы повернуть комнату."
         ></canvas>
         <div id="needs"></div>
-        <button
+        <div id="rightDock"><button
           id="deckBtn"
           data-do="music"
           aria-label="Музыка. Открыть магнитофон"
           aria-haspopup="dialog"
-        ></button>
+        ></button></div>
+        <div id="pickup" hidden><kbd>Пробел</kbd><b></b><span class="nextPick"><kbd>Q</kbd>Ещё</span><span class="goQuick"><kbd>E</kbd>Кайфануть</span></div>
         <div class="tools" id="tools"></div>
+        <div id="bigActions"></div>
         <div id="stick" aria-hidden="true"><i></i></div>
         <div id="loading">Поднимаю жалюзи…</div>
       </div>
@@ -69,6 +73,7 @@
             type="button"
             id="quick"
             data-do="quick"
+            aria-keyshortcuts="E"
             aria-haspopup="dialog"
           >
             <i aria-hidden="true"></i><span>КАЙФАНУТЬ</span>
