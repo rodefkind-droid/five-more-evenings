@@ -1,0 +1,1812 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0e241f"><meta name="referrer" content="no-referrer"><title>Ещё пять минут. Ключ от мансарды</title><link rel="canonical" href="https://rodefkind-droid.github.io/five-more-evenings/key/"><meta name="description" content="Мансарда в подарок, 24 питомца, Трындер и свой дом с гаражом. Листай 50 кадров, слушай поздравление и читай все 50 изменений."><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Ещё пять минут"><meta property="og:type" content="article"><meta property="og:title" content="Ещё пять минут. Ключ от мансарды"><meta property="og:url" content="https://rodefkind-droid.github.io/five-more-evenings/key/"><meta property="og:description" content="Мансарда в подарок, 24 питомца, Трындер и свой дом с гаражом. Листай 50 кадров, слушай поздравление и читай все 50 изменений."><meta property="og:image" content="https://rodefkind-droid.github.io/five-more-evenings/key/cover.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="Скебоб с ключом от мансарды под новогодний салют"><meta name="twitter:card" content="summary_large_image"><style>@font-face{font-family:literata;font-style:normal;font-weight:200 900;font-display:swap;unicode-range:U+0400-052F,U+2DE0-2DFF,U+A640-A69F,U+20BD;src:url("3d92ea8d1c8745e6.woff2") format("woff2")}@font-face{font-family:literata;font-style:normal;font-weight:200 900;font-display:swap;unicode-range:U+0000-00FF,U+0300-036F,U+2000-206F,U+20AC,U+2116,U+2190-21FF,U+2212,U+2215,U+FEFF;src:url("f8a0ac30b626e0bb.woff2") format("woff2")}@font-face{font-family:manrope;font-style:normal;font-weight:200 900;font-display:swap;unicode-range:U+0400-052F,U+2DE0-2DFF,U+A640-A69F,U+20BD;src:url("b287fa8950a9aea1.woff2") format("woff2")}@font-face{font-family:manrope;font-style:normal;font-weight:200 900;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF;src:url("3096b36f3af82e3e.woff2") format("woff2")}@font-face{font-family:manrope;font-style:normal;font-weight:200 900;font-display:swap;unicode-range:U+0000-00FF,U+0300-036F,U+2000-206F,U+20AC,U+2116,U+2190-21FF,U+2212,U+2215,U+FEFF;src:url("8f0d4877beac82c6.woff2") format("woff2")}
+* {
+  box-sizing: border-box;
+}
+:root {
+  color-scheme: dark;
+  --night: #0a1917;
+  --ink: #ffebca;
+  --dim: #c3d3c1;
+  --line: #806236;
+  --gold: #ffc971;
+  --deep: #11312a;
+  --curve: cubic-bezier(0.16, 1, 0.3, 1);
+  font:
+    500 17px/1.55 manrope,
+    system-ui,
+    sans-serif;
+  letter-spacing: 0.003em;
+  font-variant-numeric: tabular-nums;
+  scrollbar-color: #97693c #0d211d;
+  background: var(--night);
+  color: var(--ink);
+}
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #132e27, #091815 1150px, #0b201c);
+  min-height: 100vh;
+}
+::selection {
+  color: #191710;
+  background: #ffda92;
+}
+[hidden] {
+  display: none !important;
+}
+:focus-visible {
+  outline: 3px solid #ffdf9a;
+  outline-offset: 5px;
+}
+main {
+  width: min(1088px, 92%);
+  margin: auto;
+}
+button,
+a {
+  font: inherit;
+  font-weight: 760;
+  cursor: pointer;
+  color: inherit;
+  touch-action: manipulation;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+button {
+  border: 0;
+  padding: 0;
+  background: none;
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+svg {
+  display: block;
+  flex-shrink: 0;
+}
+.i {
+  width: 22px;
+  height: 22px;
+}
+header,
+.brand,
+.actions,
+.open,
+#share,
+.voice,
+.first {
+  display: flex;
+  align-items: center;
+}
+header {
+  min-height: 76px;
+  gap: 14px;
+  justify-content: space-between;
+  padding-top: env(safe-area-inset-top);
+}
+.brand {
+  font:
+    830 clamp(1.2rem, 2.4vw, 1.64rem)/1.1 literata,
+    serif;
+  letter-spacing: -0.03em;
+  gap: 12px;
+  color: #ffda98;
+}
+.brand img {
+  border-radius: 8px;
+  width: 46px;
+  height: 46px;
+  display: block;
+}
+.open,
+#share {
+  display: inline-flex;
+  gap: 14px;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0.56rem 1.1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  line-height: 1.23;
+}
+.open {
+  background: linear-gradient(#ffdd96, #eca753);
+  color: #34200e;
+  box-shadow: 0 3px 9px #081a155c;
+}
+.open .arrow {
+  transition: transform 0.24s var(--curve);
+}
+.open:hover {
+  background: #ffde98;
+}
+.open:hover .arrow {
+  transform: translateX(3px);
+}
+button:active,
+.open:active {
+  filter: brightness(0.87);
+}
+.envelope {
+  border: 1px solid #c08a47;
+  border-radius: 16px;
+  overflow: hidden;
+  background: linear-gradient(111deg, #153b31, #102822 82%);
+  position: relative;
+}
+.picture {
+  position: relative;
+  border-bottom: 2px solid #c28a48;
+}
+.bird {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: cover;
+  object-position: 50% 57%;
+}
+.wax {
+  position: absolute;
+  bottom: -57px;
+  right: 5.5%;
+  filter: drop-shadow(0 6px 7px #0c0c0c78);
+  transform: rotate(8deg);
+  animation: stamp 0.72s var(--curve) both;
+  transform-origin: 50% 10%;
+}
+.wax svg {
+  width: 98px;
+  height: 98px;
+}
+@keyframes stamp {
+  0% {
+    transform: translateY(-20px) scale(1.13) rotate(15deg);
+    filter: drop-shadow(0 14px 14px #0c0c0c77);
+  }
+  65% {
+    transform: translateY(1px) scale(0.99) rotate(7deg);
+  }
+  100% {
+    transform: rotate(8deg);
+    filter: drop-shadow(0 6px 7px #0c0c0c78);
+  }
+}
+.welcome {
+  padding: clamp(20px, 3.2vw, 37px) clamp(24px, 4vw, 48px)
+    clamp(22px, 3.6vw, 42px);
+}
+h1,
+h2,
+p,
+figure,
+blockquote {
+  margin: 0;
+}
+h1,
+h2 {
+  font-family: literata, Georgia, serif;
+  font-weight: 820;
+  letter-spacing: -0.034em;
+  line-height: 1.13;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(2.1rem, 5.55vw, 3.94rem);
+  color: #ffdfaa;
+  padding-right: 12%;
+  margin-bottom: 0.35em;
+}
+h2 {
+  font-size: clamp(1.6rem, 3.2vw, 2.1rem);
+  color: #ffdb98;
+}
+p {
+  max-width: 70ch;
+  text-wrap: pretty;
+  color: #e4e9d7;
+}
+p + p {
+  margin-top: 1em;
+}
+strong {
+  font-weight: 800;
+  color: #ffdb95;
+}
+.greeting {
+  font-size: 1.13rem;
+  line-height: 1.48;
+  color: #fff2d6;
+}
+.first {
+  align-items: flex-start;
+  gap: clamp(24px, 4vw, 68px);
+  justify-content: space-between;
+}
+.first > div:first-child {
+  flex: 1;
+}
+.listen {
+  width: 262px;
+  max-width: 100%;
+  flex-shrink: 0;
+  padding-top: 5px;
+}
+.voice {
+  gap: 14px;
+  position: relative;
+  width: 100%;
+  text-align: left;
+  min-height: 74px;
+}
+.voice .disc {
+  width: 58px;
+  aspect-ratio: 1;
+  color: #3c2414;
+  background: linear-gradient(145deg, #ffe0a2, #e79940);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  box-shadow: 0 6px 18px #051c1673;
+}
+.voice:hover .disc {
+  background: #ffe2ac;
+}
+.voice .disc .play {
+  margin-left: 3px;
+}
+.voice:not(.playing) .pause,
+.voice.playing .play {
+  display: none;
+}
+.voice strong {
+  display: block;
+  font-size: 1.06rem;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: #ffde9b;
+}
+.voice small {
+  display: block;
+  font-size: 0.81rem;
+  color: var(--dim);
+  font-weight: 650;
+}
+#beat {
+  display: flex;
+  height: 23px;
+  gap: 2px;
+  align-items: center;
+  padding: 4px 0;
+  width: 100%;
+  margin: 3px 0 1px;
+}
+#beat i {
+  background: #90b5a0;
+  flex: 1;
+  min-width: 1px;
+  border-radius: 2px;
+}
+#beat i.played {
+  background: #ffc76c;
+}
+.listen details {
+  margin-top: 7px;
+}
+summary {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  color: #dee8d3;
+  font-size: 0.87rem;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+  width: fit-content;
+  max-width: 100%;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-color: #759e8d;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary:hover {
+  color: #ffde9b;
+}
+blockquote {
+  margin-top: 6px;
+  font:
+    530 0.94rem/1.53 literata,
+    Georgia,
+    serif;
+  color: #f8e7c5;
+}
+article {
+  padding: 0 clamp(0px, 1vw, 14px);
+  margin-top: 10px;
+}
+.letter {
+  display: grid;
+  grid-template-columns: 1fr 1.08fr;
+  align-items: center;
+  column-gap: clamp(27px, 4.4vw, 64px);
+  padding: 54px 0;
+  border-top: 1px solid #5a603c;
+}
+.letter:first-child {
+  border: 0;
+}
+.letter:nth-child(even) {
+  grid-template-columns: 1.08fr 1fr;
+}
+.letter:nth-child(even) .writing {
+  order: 2;
+}
+.writing {
+  min-width: 0;
+}
+.writing h2 {
+  margin-bottom: 0.68em;
+}
+.writing p {
+  font-size: 1rem;
+  line-height: 1.58;
+}
+.album {
+  min-width: 0;
+  font-size: 0.88rem;
+  width: 100%;
+  align-self: center;
+}
+.enlarge {
+  position: relative;
+  display: block;
+  border: 1px solid #b88b51;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #0d201e;
+  width: 100%;
+  cursor: zoom-in;
+  aspect-ratio: 1.6;
+  touch-action: pan-y pinch-zoom;
+}
+.enlarge img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.expand {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 8px;
+  color: #f9d998;
+  background: #061310e6;
+  border-radius: 6px;
+}
+.enlarge:hover {
+  border-color: #ffdc92;
+}
+.enlarge:hover .expand {
+  background: #28584a;
+  color: white;
+}
+.advance {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+.advance > div {
+  font-size: 0.89rem;
+  line-height: 1.34;
+  color: var(--ink);
+  font-weight: 660;
+  text-align: center;
+  text-wrap: balance;
+  min-height: 45px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+.count {
+  display: block;
+  font:
+    680 0.76rem/1.3 manrope,
+    sans-serif;
+  color: #bfceb8;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.045em;
+  margin-bottom: 3px;
+}
+.advance button,
+.exit,
+.magnify {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  color: #ecbf76;
+  border-radius: 50%;
+  border: 1px solid #946e3c;
+}
+.advance button:hover,
+.exit:hover,
+.magnify:hover {
+  background: #2b4c3d;
+  color: #fff3cf;
+}
+footer {
+  padding: 0 0 calc(72px + env(safe-area-inset-bottom));
+  text-align: center;
+}
+footer:before {
+  display: block;
+  content: "";
+  height: 1px;
+  background: #5a603c;
+  position: relative;
+  top: 12px;
+}
+.point {
+  position: relative;
+  width: 105px;
+  height: 24px;
+  margin: 0 auto 33px;
+  color: #dfad6b;
+  background: #0b201c;
+  padding: 0 17px;
+}
+footer p {
+  max-width: 64ch;
+  margin: 1.2em auto;
+  color: #dfebd4;
+}
+.actions {
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 26px;
+}
+#share {
+  color: #ffdf9f;
+  border: 1px solid #996e37;
+}
+#share:hover {
+  background: #224839;
+}
+#feedback {
+  font-weight: 620;
+  color: #ffdb98;
+  font-size: 0.93rem;
+}
+#backup {
+  display: block;
+  margin: 20px auto;
+  background: #132e27;
+  color: var(--ink);
+  padding: 16px;
+  min-height: 170px;
+  width: min(100%, 680px);
+  font: inherit;
+  caret-color: #ffd183;
+  resize: vertical;
+}
+.zoomed .up {
+  display: none;
+}
+@media (max-width: 830px) {
+  :root {
+    font-size: 16px;
+  }
+  main {
+    width: min(690px, 94%);
+  }
+  .letter,
+  .letter:nth-child(even) {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+    padding: 34px 0 28px;
+  }
+  .letter:nth-child(even) .writing {
+    order: 0;
+  }
+  h1 {
+    font-size: clamp(2rem, 6vw, 3rem);
+    padding-right: 75px;
+    margin-bottom: 17px;
+  }
+  h2 {
+    font-size: 1.9rem;
+  }
+  .first {
+    gap: 15px;
+    flex-direction: column;
+  }
+  .wax {
+    right: 5%;
+    bottom: -45px;
+  }
+  .wax svg {
+    width: 79px;
+    height: 79px;
+  }
+  .listen {
+    width: 100%;
+    border-top: 1px solid #476453;
+    margin-top: 5px;
+    padding-top: 15px;
+  }
+  .voice {
+    width: min(290px, 100%);
+  }
+  .listen details {
+    margin-top: 0;
+  }
+  .bird {
+    max-height: none;
+  }
+  header {
+    min-height: 68px;
+  }
+}
+@media (max-width: 520px) {
+  main {
+    width: 100%;
+  }
+  .brand {
+    gap: 8px;
+    font-size: 1.22rem;
+  }
+  .brand img {
+    height: 36px;
+    width: 36px;
+  }
+  header {
+    padding-inline: 4.5%;
+  }
+  header .open {
+    min-height: 44px;
+    padding: 0.5em 0.86em;
+    font-size: 0.91rem;
+    gap: 7px;
+  }
+  header .i {
+    width: 19px;
+  }
+  .envelope {
+    border-radius: 0;
+    border-right: none;
+    border-left: none;
+  }
+  .welcome {
+    padding: 23px 5% 21px;
+  }
+  .wax {
+    bottom: -34px;
+    right: 6%;
+  }
+  .wax svg {
+    width: 61px;
+    height: 61px;
+  }
+  h1 {
+    font-size: clamp(2.1rem, 9vw, 2.64rem);
+    padding-right: 45px;
+    max-width: 11ch;
+  }
+  .greeting {
+    font-size: 1.08rem;
+  }
+  article,
+  footer {
+    padding-inline: 5%;
+  }
+  article {
+    margin: 0;
+  }
+  .letter {
+    gap: 18px;
+  }
+  .writing h2 {
+    margin-bottom: 0.49em;
+  }
+  .advance > div {
+    font-size: 0.88rem;
+  }
+  .point {
+    margin-bottom: 24px;
+  }
+  .voice {
+    min-height: 69px;
+  }
+  #share,
+  .actions .open {
+    width: 100%;
+    min-height: 52px;
+  }
+}
+@media (max-width: 352px) {
+  .brand {
+    font-size: 1.05rem;
+    gap: 6px;
+  }
+  .brand img {
+    width: 31px;
+    height: 31px;
+  }
+  header .open {
+    padding: 0.45rem 0.64rem;
+    gap: 4px;
+  }
+  h1 {
+    font-size: 1.94rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media print {
+  body,
+  :root {
+    color-scheme: light;
+    background: white !important;
+    color: #121b19 !important;
+  }
+  p,
+  strong,
+  h1,
+  h2,
+  .brand,
+  .envelope p,
+  .writing p {
+    color: #111 !important;
+  }
+  header .open,
+  .listen,
+  .actions,
+  .wax,
+  .expand,
+  .advance button,
+  dialog,
+  .point {
+    display: none !important;
+  }
+  .letter,
+  .envelope {
+    break-inside: avoid;
+  }
+  .envelope {
+    background: none;
+  }
+  .letter {
+    padding: 1.2rem 0;
+  }
+  .advance {
+    display: block;
+  }
+  .count,
+  .advance > div,
+  .caption {
+    color: #121b19 !important;
+  }
+  #feedback,
+  #backup {
+    display: none !important;
+  }
+  main {
+    width: 100%;
+  }
+}
+/* The raw document also works as a vertical filmstrip in scriptless viewers. */
+.take,
+#toc,
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 22px;
+}
+.take {
+  margin-top: 23px;
+  border-top: 1px solid #516147;
+  padding-top: 21px;
+}
+.take > * {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  color: var(--gold);
+}
+.take a,
+.toTop,
+nav a,
+#copyFull,
+.jump {
+  color: #ffe0aa;
+  font-size: 0.95rem;
+  font-weight: 700;
+  min-height: 46px;
+  padding: 7px 2px;
+  align-items: center;
+  display: inline-flex;
+  gap: 10px;
+  text-decoration: underline;
+  text-decoration-color: #b09c6599;
+  text-underline-offset: 5px;
+}
+#allPhotos {
+  border-radius: 8px;
+  padding: 11px 19px;
+  border: 1px solid #bd955f;
+  background: #224636;
+  color: #ffe0a0;
+}
+#allPhotos:hover {
+  background: #315948;
+  color: #fff0ce;
+}
+#toc {
+  margin: 18px 1% 0;
+  padding: 0 0 15px;
+  border-bottom: 1px solid #516147;
+  justify-content: space-between;
+  align-items: start;
+}
+#toc details {
+  flex: 1;
+  min-width: 155px;
+}
+#toc summary {
+  display: flex;
+  min-height: 46px;
+  gap: 10px;
+  font-size: 1rem;
+  color: var(--gold);
+  text-decoration: none;
+  font-weight: 770;
+}
+#toc summary::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+#toc details[open] summary::after {
+  transform: translateY(1px) rotate(225deg);
+}
+#toc nav {
+  padding-block: 8px;
+  gap: 2px 21px;
+}
+#toc nav a:hover,
+.jump:hover,
+#copyFull:hover,
+.take a:hover,
+.toTop:hover {
+  color: white;
+}
+#toc label {
+  cursor: pointer;
+  display: inline-flex;
+  gap: 9px;
+  min-height: 46px;
+  align-items: center;
+  font-weight: 680;
+  font-size: 0.94rem;
+  color: #dde6cd;
+}
+#stack {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--gold);
+  margin: 0;
+}
+.letter {
+  scroll-margin-top: 12px;
+}
+.letter h2:focus {
+  outline: 0;
+}
+.letter .writing strong {
+  font-weight: 820;
+}
+.album {
+  position: sticky;
+  align-self: start;
+  top: max(1rem, calc(50dvh - 205px));
+}
+.slide {
+  min-width: 0;
+  flex: 0 0 100%;
+  width: 100%;
+  overflow: hidden;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+.slide .enlarge {
+  aspect-ratio: 1.58;
+  display: block;
+  padding: 0;
+}
+.enlarge:focus-visible {
+  outline: 0;
+}
+.enlarge:focus-visible::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border: 3px solid var(--gold);
+  border-radius: 7px;
+}
+.strip,
+.scope {
+  width: 100%;
+  max-width: 100%;
+  user-select: none;
+  -webkit-user-select: none;
+  overscroll-behavior-x: contain;
+  overflow-anchor: none;
+}
+.ready body:not(.stacking) .strip,
+.scope {
+  display: flex;
+  overflow: auto hidden;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  touch-action: auto;
+}
+.strip::-webkit-scrollbar,
+.scope::-webkit-scrollbar {
+  display: none;
+}
+.strip.dragging,
+.scope.dragging {
+  scroll-snap-type: none !important;
+  cursor: grabbing;
+}
+.strip.dragging .enlarge,
+.scope.dragging .photo {
+  cursor: grabbing;
+  pointer-events: none;
+}
+.strip button,
+.strip img,
+.scope img {
+  touch-action: auto;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
+}
+.slide figcaption {
+  margin: 0.55em 5px 1.6em;
+  font-size: 0.96rem;
+  text-align: center;
+  color: #e7d8b9;
+  text-wrap: pretty;
+}
+.ready body:not(.stacking) figcaption,
+.stacking .album .advance,
+html:not(.ready)
+  :is(
+    .album .advance,
+    .expand,
+    .voice,
+    #share,
+    #copyFull,
+    #allPhotos,
+    #toc label
+  ) {
+  display: none;
+}
+html:not(.ready) .enlarge {
+  pointer-events: none;
+}
+html:not(.ready) .album,
+.stacking .album {
+  position: static;
+}
+audio {
+  width: 100%;
+  max-width: 300px;
+}
+.ready audio {
+  display: none;
+}
+.advance {
+  min-height: 63px;
+}
+.count {
+  font-size: 0.82rem;
+}
+.locked {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+#large {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  background: #071714;
+  border-radius: 12px;
+  box-sizing: border-box;
+  overflow: hidden;
+  width: min(100%, 1500px);
+  max-width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  max-height: 100vh;
+  max-height: 100dvh;
+  padding: env(safe-area-inset-top) max(env(safe-area-inset-right), 10px)
+    env(safe-area-inset-bottom) max(env(safe-area-inset-left), 10px);
+}
+#large:not([open]) {
+  display: none;
+}
+#large[open] {
+  display: grid;
+  grid-template-rows: 60px minmax(0, 1fr) auto auto;
+  align-items: center;
+  justify-items: center;
+}
+#large .exit,
+#large .magnify {
+  position: absolute;
+  top: calc(env(safe-area-inset-top) + 7px);
+  z-index: 2;
+}
+#large .exit {
+  right: max(env(safe-area-inset-right), 12px);
+}
+#large .magnify {
+  left: max(env(safe-area-inset-left), 12px);
+}
+.dhead {
+  padding-inline: 52px;
+  text-align: center;
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+#large .scope {
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  max-height: none;
+  align-items: stretch;
+}
+#large .pane {
+  width: 100%;
+  height: 100%;
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  overflow: hidden;
+  min-width: 0;
+}
+#large .photo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  max-height: none;
+  cursor: pointer;
+  display: block;
+}
+#large.zoomed .scope {
+  overflow: hidden;
+  scroll-snap-type: none;
+}
+#large.zoomed .pane[aria-hidden="false"] {
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+#large.zoomed .pane[aria-hidden="false"] .photo {
+  width: max(200%, min(1420px, 320%));
+  height: auto;
+  max-width: none;
+  min-height: 100%;
+  cursor: zoom-out;
+}
+#large .advance {
+  width: min(100%, 710px);
+  margin: 6px auto;
+  gap: 9px;
+  padding-inline: 4px;
+}
+#large .jump {
+  margin: 0 auto 7px;
+}
+@media (max-width: 830px) {
+  .album {
+    position: static;
+    top: auto;
+  }
+  #toc {
+    margin-inline: 0;
+  }
+  .ready .letter .writing {
+    display: contents;
+  }
+  .ready .letter h2 {
+    order: -2;
+    margin: 0;
+  }
+  .ready .letter .album {
+    order: -1;
+  }
+  .ready .letter p + p {
+    margin: 0;
+  }
+  .ready .letter .writing p {
+    font-size: 1.03rem;
+  }
+}
+@media (max-width: 520px) {
+  .take {
+    gap: 8px 16px;
+    justify-content: center;
+  }
+  #allPhotos {
+    width: 100%;
+    min-height: 51px;
+  }
+  #toc {
+    margin: 10px 5% 0;
+    gap: 0 8px;
+    padding-bottom: 8px;
+  }
+  #toc details {
+    min-width: 127px;
+  }
+  #toc summary {
+    font-size: 0.92rem;
+    gap: 7px;
+  }
+  #toc label {
+    font-size: 0.84rem;
+    gap: 6px;
+  }
+  #stack {
+    width: 18px;
+    height: 18px;
+  }
+  #large .advance > div {
+    font-size: 0.93rem;
+  }
+  #large .jump {
+    margin: 0 auto 2px;
+  }
+  #large .count {
+    font-size: 0.81rem;
+  }
+  .letter .album {
+    width: 100%;
+  }
+}
+@media (max-height: 535px) and (orientation: landscape) {
+  #large[open] {
+    grid-template-rows: minmax(0, 1fr) auto;
+    grid-template-columns: 52px minmax(0, 1fr) 52px;
+  }
+  #large .scope {
+    grid-area: 1/2;
+  }
+  #large .advance {
+    grid-area: 2/1/3/4;
+    margin: 0;
+    min-height: 54px;
+  }
+  #large .advance > div {
+    min-height: 46px;
+    font-size: 0.87rem;
+  }
+  #large .dhead {
+    display: none;
+  }
+  #large .jump {
+    position: absolute;
+    right: max(env(safe-area-inset-right), 10px);
+    top: 40%;
+    margin: 0;
+    max-width: 50px;
+    line-height: 1.16;
+    font-size: 0;
+  }
+  #large .jump::after {
+    content: "К главе";
+    font-size: 0.78rem;
+  }
+}
+@media print {
+  #toc,
+  .take,
+  #large,
+  .toTop,
+  .actions {
+    display: none !important;
+  }
+  .album {
+    position: static;
+  }
+  .ready body:not(.stacking) .strip {
+    display: block;
+    overflow: visible;
+  }
+  .slide:not(:first-child) {
+    display: none;
+  }
+  .ready body:not(.stacking) .letter .advance {
+    display: none;
+  }
+  .ready body:not(.stacking) figcaption,
+  figcaption {
+    color: #171b0d;
+    display: block;
+  }
+  .letter {
+    display: block;
+    break-inside: auto;
+    margin: 12px 0;
+  }
+  .letter .writing p {
+    break-inside: avoid;
+  }
+  .slide {
+    break-inside: avoid;
+    max-width: 439px;
+    margin: 10px auto;
+  }
+}
+
+#inside {
+  min-width: 0;
+  width: min(810px, 94%);
+  border-top: 1px solid #735833;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  max-height: 20dvh;
+  padding: 14px 4px 4px 8px;
+  scrollbar-width: thin;
+}
+#inside p {
+  font-size: 1rem;
+  line-height: 1.48;
+  margin: 0 auto;
+}
+#inside:focus-visible {
+  outline-offset: 0;
+}
+#large[open] {
+  grid-template-rows: 60px minmax(0, 1fr) auto auto auto;
+}
+#large.zoomed #inside {
+  display: none;
+}
+#large.zoomed .jump {
+  grid-row: 5;
+}
+#large:focus-visible {
+  outline: none;
+}
+#large .scope:focus-visible {
+  outline-offset: -3px;
+}
+@media (orientation: portrait) and (max-width: 830px) {
+  #inside {
+    width: 96%;
+    max-height: 35dvh;
+    padding-top: 15px;
+  }
+  #inside p {
+    font-size: 1.02rem;
+    line-height: 1.46;
+  }
+  #large .jump {
+    min-height: 48px;
+  }
+  #large .advance {
+    margin-bottom: 15px;
+  }
+  #large .advance > div {
+    min-height: 60px;
+  }
+}
+@media (max-height: 675px) and (orientation: landscape) {
+  #large[open] {
+    grid-template-rows: minmax(0, 1fr) auto;
+    grid-template-columns: 52px minmax(0, 1fr) 52px;
+  }
+  #large .scope {
+    grid-area: 1/2;
+  }
+  #large .dhead,
+  #inside {
+    display: none;
+  }
+  #large .advance {
+    grid-area: 2/1/3/4;
+    min-height: 54px;
+    margin: 0;
+  }
+  #large .jump,
+  #large.zoomed .jump {
+    position: absolute;
+    grid-row: auto;
+    right: max(env(safe-area-inset-right), 10px);
+    top: 40%;
+    margin: 0;
+    max-width: 50px;
+    line-height: 1.16;
+    font-size: 0;
+  }
+  #large .jump::after {
+    content: "К главе";
+    font-size: 0.78rem;
+  }
+}
+@media (max-height: 650px) and (orientation: portrait) {
+  #inside {
+    max-height: 30dvh;
+    padding: 8px 5px;
+  }
+  #inside p {
+    font-size: 0.94rem;
+  }
+  #large .advance {
+    margin-bottom: 7px;
+  }
+}
+</style></head><body><main id="begin"><header><div class="brand"><img alt="" width="48" height="48" src="7ccd4775782d4c7f.png"><span>Ещё пять минут</span></div><a class="open" href="https://rodefkind-droid.github.io/five-more-evenings/hall.html" rel="noreferrer">Играть<svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a></header><div class="envelope"><div class="picture"><img class="bird" width="1440" height="612" alt="Скебоб с золотым ключом в клюве. За открытой дверью новая комната, за окном салют." src="cbd36feb4aed9871.webp"><div class="wax"><svg aria-hidden="true" width="64" height="64" viewBox="0 0 64 64"><path d="M15 36 5 61 18 57 25 64 32 42 42 63 48 56 60 59 48 35" fill="#ad3b2e" stroke="#611f1b" stroke-width="2"/><circle cx="32" cy="27" r="25" fill="#a73022" stroke="#791d1b" stroke-width="2"/><circle cx="32" cy="27" r="20" fill="#86261c" stroke="#ed9254" stroke-width="2"/><g fill="none" stroke="#ffdd93" stroke-linecap="round" stroke-width="3.3" transform="rotate(-35 32 27)"><circle cx="24" cy="27" r="6"/><path d="M30 27h14v6m-6-5v4"/></g></svg></div></div><div class="welcome"><h1>Ключ от мансарды</h1><div class="first"><div><p class="greeting">С Новым годом, кайфарики! Скебоб принёс ключ от мансарды. Как эта птица, блядь, обошла очередь на жильё?</p><p><strong>Комната в подарок всем.</strong> Если уже играл, нажми «Продолжить». В старом сохранении тебя ждут ещё 5&nbsp;000&nbsp;₽. Закончи начатое дело, вернись в комнату и загляни в конверт.</p></div><div class="listen"><audio id="voice" controls preload="none" playsinline src="876e7f888e29cdd4.mp3"></audio><button class="voice" type="button" aria-label="Слушать поздравление"><span class="disc"><svg class="i play" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path fill="currentColor" stroke="none" d="M7 3v18l14-9z"/></svg><svg class="i pause" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M8 5v14M16 5v14" stroke-width="4"/></svg></span><span><strong id="tell">Поздравление</strong><span id="beat" role="presentation"></span><small id="counter">Рассказчик, 0:16</small></span></button><details><summary>Текст поздравления</summary><blockquote>Ну что, кайфарик, с Новым годом! За то, что зашёл на пять минут и остался тут жить, государство дарит тебе комнату. Ключ у Скебоба. Скебоб, блядь, отдай. Вот. С новосельем!</blockquote></details></div></div><div class="take"><button id="allPhotos" type="button"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg>Листать все 50 кадров</button><a href="#pets">Сразу к зверушкам<svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a></div></div></div><div id="toc"><details><summary>Все 50 изменения</summary><nav aria-label="Оглавление"><a href="#pets">Питомцы</a><a href="#kitchen">Кухня</a><a href="#home">Жильё</a><a href="#garage">Гараж</a><a href="#phone">Трындер</a><a href="#shift">Работа</a><a href="#talents">Таланты</a><a href="#collection">Снаряга</a><a href="#friends">Подъезд</a><a href="#controls">Управление</a></nav></details><label><input id="stack" type="checkbox">Все фото подряд</label></div><article id="notes"><section class="letter" id="pets" aria-labelledby="title-pets"><div class="writing"><h2 tabindex="-1" id="title-pets">У тебя теперь лапы</h2><p><strong>Скебоб остаётся.</strong> Позови Шурика и устрой им удачный совместный перекур. Шурик пойдёт домой налегке. Птица уже здесь живёт, просто вы с ней это ещё не обсуждали.</p><p><strong>У Джонса своя история.</strong> Десять игровых дней, четыре сцены и тихое место у батареи. Если он давно у тебя и дата покупки потерялась, отсчёт пойдёт с обновления. Почаще с ним сиди.</p><p><strong>В магазине откроются «Питомцы».</strong> После истории Джонса выбирай из 24 зверят. Корги Элли уже спёрла тапок, шпиц Буся поёт в расчёску. Ещё есть лохматая Хана, кошка Рупи, рыжий Богдан, шесть скебобов и черепаха Загрузка. Можешь взять нескольких и выбрать, кто займёт лежанку.</p><p><strong>Скебобов теперь целая стая.</strong> Диджей Клёв чистит винил пузом, Палыч ставит двойки газетам, Пультмен вырубает футбол перед голом. В компанию к ним можно забрать Крышкина, Флекса и Киселя. Шуриков Скебоб в эту шестёрку не входит.</p><p><strong>Голод у каждого свой.</strong> Раздай корм сразу всем или наполни одну миску. Если на счету хрен да маленько, Зоя раз за вечер подкинет каждому по горсти. Скебобу сгодятся и семечки.</p><p><strong>В шкафу 11 нарядов.</strong> Ушанка «Чё?», олимпийка «Три сосиски», бабушкин свитер. Крути питомца на примерке. Наряд покупаешь один раз, одеть в него можно всю банду.</p><p><strong>Перед сном собакам надо во двор.</strong> Выводи сразу всех. Пройди три точки на снегу, обнюхай морковку или поищи мяч, потом вытри лапы у подъезда. Маршрут меняется. Ходы останутся при тебе. Если отвлечёшься, в этот же вечер можно продолжить с того же места.</p></div><div class="album" role="group" aria-label="Питомцы"><div class="strip"><figure class="slide" data-line="7"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Буся в бабушкином свитере"><img draggable="false" width="1366" height="811" loading="eager" decoding="async" alt="Буся в бабушкином свитере" src="63ee0e8d34d8af27.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Буся в бабушкином свитере</figcaption></figure><figure class="slide" data-line="3"><button type="button" class="enlarge" aria-label="Открыть на весь экран. У Элли с Рупи в магазине ещё 22 соседа"><img draggable="false" width="1366" height="811" loading="lazy" decoding="async" alt="У Элли с Рупи в магазине ещё 22 соседа" src="2e9ad55b30bc3eeb.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>У Элли с Рупи в магазине ещё 22 соседа</figcaption></figure><figure class="slide" data-line="4"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Первая встреча с корги Элли"><img draggable="false" width="1366" height="811" loading="lazy" decoding="async" alt="Первая встреча с корги Элли" src="521d2bfe6d56b3ca.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Первая встреча с корги Элли</figcaption></figure><figure class="slide" data-line="5"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Шесть скебобов на выбор"><img draggable="false" width="1366" height="811" loading="lazy" decoding="async" alt="Шесть скебобов на выбор" src="991322d983f2e8a1.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Шесть скебобов на выбор</figcaption></figure><figure class="slide" data-line="6"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Миска, гардероб и время идти во двор"><img draggable="false" width="1366" height="811" loading="lazy" decoding="async" alt="Миска, гардероб и время идти во двор" src="e461a20f65f53157.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Миска, гардероб и время идти во двор</figcaption></figure><figure class="slide" data-line="8"><button type="button" class="enlarge" aria-label="Открыть на весь экран. У снеговика проверяем, куда делась морковка"><img draggable="false" width="1366" height="811" loading="lazy" decoding="async" alt="У снеговика проверяем, куда делась морковка" src="aaa9d5f899170ff5.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>У снеговика проверяем, куда делась морковка</figcaption></figure><figure class="slide" data-line="2"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Шурик ушёл, Скебоб остался"><img draggable="false" width="1360" height="860" loading="lazy" decoding="async" alt="Шурик ушёл, Скебоб остался" src="104ef88daba98f34.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Шурик ушёл, Скебоб остался</figcaption></figure></div><div class="advance"><button type="button" data-move="-1" aria-label="Предыдущий кадр"><svg class="i left" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m15 5-7 7 7 7"/></svg></button><div><span class="count">1 из 7</span> <span class="caption" aria-live="polite">Буся в бабушкином свитере</span></div><button type="button" data-move="1" aria-label="Следующий кадр"><svg class="i right" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m9 5 7 7-7 7"/></svg></button></div></div></section><section class="letter" id="kitchen" aria-labelledby="title-kitchen"><div class="writing"><h2 tabindex="-1" id="title-kitchen">Жрать подано</h2><p><strong>На кухне 16 продуктов и 12 рецептов.</strong> В холодильнике видно, что испортится первым. На столе моешь, чистишь и режешь. У плиты мешаешь, разбиваешь яйца, ловишь момент, чтобы перевернуть. У каждого блюда свой порядок.</p><p><strong>Теперь продукты можно спасти.</strong> «Северный полюс» даёт новым продуктам два лишних вечера свежести. С талантом «Заточил об кружку» кухня простит один кривой жест за блюдо. Даже на последнем блине.</p><p><strong>Суп дождётся.</strong> Можно отойти и вернуться к тому же шагу. А когда готовить уже заебало, есть доставка. С талантом «Завтра доем» одна готовка даёт две порции. В холодильник влезают три готовых блюда, каждое хранится три вечера.</p><p><strong>Талант «И хвостатому».</strong> С ним за первый домашний обед вечером получаешь корм. С «Двумя шавами на вынос» сосед платит 120&nbsp;₽ за первое идеальное блюдо. Купишь машину, развезёшь за 240&nbsp;₽.</p></div><div class="album" role="group" aria-label="Кухня"><div class="strip"><figure class="slide" data-line="9"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Готовим рис с яйцом"><img draggable="false" width="1366" height="811" loading="lazy" decoding="async" alt="Готовим рис с яйцом" src="9c75ba897eb8e6a6.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Готовим рис с яйцом</figcaption></figure><figure class="slide" data-line="10"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Что съесть сегодня, пока не протухло"><img draggable="false" width="1366" height="811" loading="lazy" decoding="async" alt="Что съесть сегодня, пока не протухло" src="0704f7d5532d4c73.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Что съесть сегодня, пока не протухло</figcaption></figure><figure class="slide" data-line="11"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Домашние рецепты"><img draggable="false" width="1366" height="811" loading="lazy" decoding="async" alt="Домашние рецепты" src="ee6435bdf3494237.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Домашние рецепты</figcaption></figure><figure class="slide" data-line="12"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Режем картошку для супа"><img draggable="false" width="1366" height="811" loading="lazy" decoding="async" alt="Режем картошку для супа" src="d9d57bb8f6a26ca5.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Режем картошку для супа</figcaption></figure></div><div class="advance"><button type="button" data-move="-1" aria-label="Предыдущий кадр"><svg class="i left" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m15 5-7 7 7 7"/></svg></button><div><span class="count">1 из 4</span> <span class="caption" aria-live="polite">Готовим рис с яйцом</span></div><button type="button" data-move="1" aria-label="Следующий кадр"><svg class="i right" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m9 5 7 7-7 7"/></svg></button></div></div></section><section class="letter" id="home" aria-labelledby="title-home"><div class="writing"><h2 tabindex="-1" id="title-home">Как мы разъехались</h2><p><strong>В квартире до 12 комнат.</strong> Иди в дверь, переходи по коридору, поднимайся по лестнице. На плане видно, где ты и куда ведёт проход. Кровать вместе с матрасом наконец можно утащить из спальни.</p><p><strong>Восемь домов от 100&nbsp;000 до 10&nbsp;000&nbsp;000&nbsp;₽.</strong> От одноэтажного домика до особняка в четыре этажа. В самом большом доме 12 помещений с гаражом. Квартиру можешь оставить себе. Получится 24 комнаты на два адреса.</p><p><strong>Коробки можно разбирать по одной.</strong> Если продашь хату вместе с вещами, мебель останется покупателю. А можешь перевезти хоть один стул, хоть всё сразу. Вещи, которым не хватило места, подождут в коробках. Перед подписью проверь список и сумму. Обратной сделки нет.</p><p><strong>Можно жить на две хаты.</strong> С талантом «Ключ под ковриком» каждая комната в оставленной квартире приносит по 120&nbsp;₽ в реальные сутки. Ключ и доступ ко всем вещам у тебя.</p><p><strong>На барахолку приехало 180 вещей.</strong> С пятого по тридцатый уровень каждые пять уровней открывается ещё по 30. У 24 особых предметов свои условия. В карточке видно, каких заслуг пока не хватает.</p><p><strong>Бабушкин ремонт теперь по желанию.</strong> Меняй обои, пол, шторы, батарею, люстру и температуру света в каждой комнате. Купленное ставь повторно бесплатно. Таланты позволяют хранить до трёх образцов и разом применить один ко всей квартире или дому.</p></div><div class="album" role="group" aria-label="Жильё"><div class="strip"><figure class="slide" data-line="13"><button type="button" class="enlarge" aria-label="Открыть на весь экран. С лестницы прямо в мансарду"><img draggable="false" width="1280" height="800" loading="lazy" decoding="async" alt="С лестницы прямо в мансарду" src="27e8a2aa87311b91.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>С лестницы прямо в мансарду</figcaption></figure><figure class="slide" data-line="1"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Скебоб принёс ключ и новогоднюю выплату"><img draggable="false" width="1366" height="811" loading="lazy" decoding="async" alt="Скебоб принёс ключ и новогоднюю выплату" src="29584b106827f453.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Скебоб принёс ключ и новогоднюю выплату</figcaption></figure><figure class="slide" data-line="16"><button type="button" class="enlarge" aria-label="Открыть на весь экран. План квартиры с комнатами"><img draggable="false" width="1440" height="900" loading="lazy" decoding="async" alt="План квартиры с комнатами" src="427fe891fd7b1a0a.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>План квартиры с комнатами</figcaption></figure><figure class="slide" data-line="14"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Особняк за десять миллионов"><img draggable="false" width="1440" height="900" loading="lazy" decoding="async" alt="Особняк за десять миллионов" src="c8192e209ec41dc3.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Особняк за десять миллионов</figcaption></figure><figure class="slide" data-line="15"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Переезд и вещи в коробках"><img draggable="false" width="1440" height="900" loading="lazy" decoding="async" alt="Переезд и вещи в коробках" src="248d2f3ae9690326.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Переезд и вещи в коробках</figcaption></figure><figure class="slide" data-line="18"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Бабушкин ремонт во всей красе"><img draggable="false" width="1366" height="811" loading="lazy" decoding="async" alt="Бабушкин ремонт во всей красе" src="207a0b470d9baae2.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Бабушкин ремонт во всей красе</figcaption></figure><figure class="slide" data-line="17"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Ремонт в стиле «дорого, бля»"><img draggable="false" width="1366" height="811" loading="lazy" decoding="async" alt="Ремонт в стиле «дорого, бля»" src="223001501666815f.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Ремонт в стиле «дорого, бля»</figcaption></figure></div><div class="advance"><button type="button" data-move="-1" aria-label="Предыдущий кадр"><svg class="i left" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m15 5-7 7 7 7"/></svg></button><div><span class="count">1 из 7</span> <span class="caption" aria-live="polite">С лестницы прямо в мансарду</span></div><button type="button" data-move="1" aria-label="Следующий кадр"><svg class="i right" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m9 5 7 7-7 7"/></svg></button></div></div></section><section class="letter" id="garage" aria-labelledby="title-garage"><div class="writing"><h2 tabindex="-1" id="title-garage">В гараже свет горит</h2><p><strong>Сначала проверь, есть ли у дома гараж.</strong> Самый дешёвый дом с гаражом стоит 195&nbsp;000&nbsp;₽. С ним откроется автосалон. Там 20 машин от 20&nbsp;000 до 5&nbsp;000&nbsp;000&nbsp;₽, 16 расцветок и возможность собрать целый автопарк. За часть красок придётся побиться.</p><p><strong>Чужой маляр берёт дорого.</strong> Учи «Сосед в малярке», он собьёт цену покраски вдвое. Сработает даже на перламутре. Взял «Жигуль» за двадцатку, выкрасил. Теперь в пробке стоит ювелирное изделие.</p><p><strong>Три маршрута, три повода материться.</strong> В порту забирай коробки и объезжай конусы, на Стрелке лови световые круги, на последней трассе проходи ворота. Где-то важнее багажник, где-то управляемость или разгон. За чистый проезд доплачивают.</p><p><strong>Каско от Палыча.</strong> С этим талантом первый сбитый конус за заезд прощается. Наконец-то в этой стране хоть что-то застраховано.</p></div><div class="album" role="group" aria-label="Гараж"><div class="strip"><figure class="slide" data-line="21"><button type="button" class="enlarge" aria-label="Открыть на весь экран. За коробками в порт"><img draggable="false" width="1440" height="900" loading="lazy" decoding="async" alt="За коробками в порт" src="41438f1c43ecd597.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>За коробками в порт</figcaption></figure><figure class="slide" data-line="19"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Первая машина за 20 000 ₽"><img draggable="false" width="1440" height="900" loading="lazy" decoding="async" alt="Первая машина за 20 000 ₽" src="215dcbf6711efab1.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Первая машина за 20 000 ₽</figcaption></figure><figure class="slide" data-line="20"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Примеряем краску в гараже"><img draggable="false" width="1440" height="900" loading="lazy" decoding="async" alt="Примеряем краску в гараже" src="166f0adaf1278aee.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Примеряем краску в гараже</figcaption></figure><figure class="slide" data-line="22"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Своя тачка под крышей"><img draggable="false" width="1440" height="900" loading="lazy" decoding="async" alt="Своя тачка под крышей" src="3f656a84f44fa804.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Своя тачка под крышей</figcaption></figure></div><div class="advance"><button type="button" data-move="-1" aria-label="Предыдущий кадр"><svg class="i left" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m15 5-7 7 7 7"/></svg></button><div><span class="count">1 из 4</span> <span class="caption" aria-live="polite">За коробками в порт</span></div><button type="button" data-move="1" aria-label="Следующий кадр"><svg class="i right" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m9 5 7 7-7 7"/></svg></button></div></div></section><section class="letter" id="phone" aria-labelledby="title-phone"><div class="writing"><h2 tabindex="-1" id="title-phone">Трындер и прочие чувства</h2><p><strong>Достань телефон.</strong> Он открывается посередине экрана. Здесь Трындер, Шурик и Саня. Записки с двери уехали в «Ещё». Вечер можно провести и без созвона с дедом.</p><p><strong>300 анкет, 839 фоток.</strong> Сначала показываем девушек. В фильтрах есть парни и все сразу. Листай фотографии, ставь лайк или смахивай влево. Лайк может остаться без ответа. Взаимность иногда приходит позже.</p><p><strong>Пиши своими словами.</strong> Или выбирай готовый ответ. Одни готовы спорить про «Хероев» до утра. Другие терпеть не могут ни телик, ни дым. В чате всплывают любимые игры, фильмы, еда, интерьер и то, что ты вчера пообещал.</p><p><strong>Можно стать парой.</strong> Нажми на сердечки и посмотри, как идут дела. Симпатия и доверие меняются даже после признания. За хамство можно улететь в вечный бан. Пока общение только в переписке, без встреч и голосовух.</p><p><strong>Вместе по сети.</strong> С этим талантом сыграй в любимую игру своей пары, посмотри фильм или приготовь любимое блюдо. Расскажи, как вышло. За тёплый ответ раз за вечер получишь три мастерства и успокоишь нервы.</p></div><div class="album" role="group" aria-label="Трындер"><div class="strip"><figure class="slide" data-line="24"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Первая анкета в Трындере"><img draggable="false" width="1440" height="900" loading="lazy" decoding="async" alt="Первая анкета в Трындере" src="7db914c4758c2b78.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Первая анкета в Трындере</figcaption></figure><figure class="slide" data-line="23"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Телефон с привычными контактами"><img draggable="false" width="1440" height="900" loading="lazy" decoding="async" alt="Телефон с привычными контактами" src="ca88837d1b783408.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Телефон с привычными контактами</figcaption></figure><figure class="slide" data-line="27"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Что запомнили из разговора"><img draggable="false" width="1440" height="900" loading="lazy" decoding="async" alt="Что запомнили из разговора" src="7f96f039094b5454.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Что запомнили из разговора</figcaption></figure><figure class="slide" data-line="25"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Темы, на которые можно поболтать"><img draggable="false" width="1440" height="900" loading="lazy" decoding="async" alt="Темы, на которые можно поболтать" src="095767d9dddc6311.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Темы, на которые можно поболтать</figcaption></figure><figure class="slide" data-line="26"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Предложение стать парой"><img draggable="false" width="1440" height="900" loading="lazy" decoding="async" alt="Предложение стать парой" src="5bef80584d68b8a6.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Предложение стать парой</figcaption></figure></div><div class="advance"><button type="button" data-move="-1" aria-label="Предыдущий кадр"><svg class="i left" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m15 5-7 7 7 7"/></svg></button><div><span class="count">1 из 5</span> <span class="caption" aria-live="polite">Первая анкета в Трындере</span></div><button type="button" data-move="1" aria-label="Следующий кадр"><svg class="i right" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m9 5 7 7-7 7"/></svg></button></div></div></section><section class="letter" id="shift" aria-labelledby="title-shift"><div class="writing"><h2 tabindex="-1" id="title-shift">Жопа тоже трудоустроена</h2><p><strong>У четырёх профессий по 32 разряда.</strong> Старый максимум стал восьмым, стаж на месте. У каждой работы по шесть вариантов смен. Меняются задания, цифры и сложность. За авралы и связки платят больше. Для постоянной надбавки пройди заказ с продолжением.</p><p><strong>Планку стажа подняли в 25 раз.</strong> Даже если задротить всю неделю, за семь активных дней выше шестнадцатого разряда не прыгнуть. На последний нужны 3&nbsp;975 отметок, 21 активный день и 50 часов в игре. Лишние отметки сохраняются.</p><p><strong>За компьютером есть биржа «Дома сижу».</strong> Ищи чужую деталь на карточке, чини сеть, собирай вывески по пикселям или проверяй счета. Заказ идёт в три этапа. Поставь стул «Пятый ролик» у компа, сядь и получай доплату.</p><p><strong>Куда воткнул комп, там и офис.</strong> Компьютер в кабинете приносит ещё 15% с заказов. Радиола в студии даёт 18% за эфир. А если перед сменой потренироваться в спортзале, за вечер можно взять ещё одну оплачиваемую работу.</p><p><strong>Свои ПВЗ, мастерская, монтажка и радио.</strong> У каждого дела десять ступеней. Выбирай между доплатой за смены и вложением в дело. Для верхней ступени нужны 55 часов игры, 21 активный день, 30-й разряд, 11 значков по профессии и три профильные вещи в комнате.</p><p><strong>Деньги приходят раз в реальные сутки.</strong> За время отсутствия накопится до семи выплат. Наградная мебель и таланты влияют на выручку. Лечь спать двенадцать раз подряд можно. Бухгалтерия тоже так пробовала.</p></div><div class="album" role="group" aria-label="Работа"><div class="strip"><figure class="slide" data-line="32"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Четыре своих дела на выбор"><img draggable="false" width="1400" height="880" loading="lazy" decoding="async" alt="Четыре своих дела на выбор" src="d26d28f7efeaf29c.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Четыре своих дела на выбор</figcaption></figure><figure class="slide" data-line="29"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Сколько осталось до повышения"><img draggable="false" width="1400" height="880" loading="lazy" decoding="async" alt="Сколько осталось до повышения" src="ad764ef923835ae8.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Сколько осталось до повышения</figcaption></figure><figure class="slide" data-line="28"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Две смены с доплатой"><img draggable="false" width="1400" height="880" loading="lazy" decoding="async" alt="Две смены с доплатой" src="82feffe21bda37bc.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Две смены с доплатой</figcaption></figure><figure class="slide" data-line="30"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Биржа заказов «Дома сижу»"><img draggable="false" width="1280" height="810" loading="lazy" decoding="async" alt="Биржа заказов «Дома сижу»" src="1073f5192649f878.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Биржа заказов «Дома сижу»</figcaption></figure><figure class="slide" data-line="31"><button type="button" class="enlarge" aria-label="Открыть на весь экран. На удалёнке чиним сеть"><img draggable="false" width="1280" height="810" loading="lazy" decoding="async" alt="На удалёнке чиним сеть" src="a2ca3ad34bb0b99e.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>На удалёнке чиним сеть</figcaption></figure><figure class="slide" data-line="33"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Что принесли свои дела"><img draggable="false" width="1400" height="880" loading="lazy" decoding="async" alt="Что принесли свои дела" src="4314b7332b428c1b.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Что принесли свои дела</figcaption></figure></div><div class="advance"><button type="button" data-move="-1" aria-label="Предыдущий кадр"><svg class="i left" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m15 5-7 7 7 7"/></svg></button><div><span class="count">1 из 6</span> <span class="caption" aria-live="polite">Четыре своих дела на выбор</span></div><button type="button" data-move="1" aria-label="Следующий кадр"><svg class="i right" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m9 5 7 7-7 7"/></svg></button></div></div></section><section class="letter" id="talents" aria-labelledby="title-talents"><div class="writing"><h2 tabindex="-1" id="title-talents">Прокачал одно, пригодилось в другом</h2><p><strong>У кубка 384 достижения.</strong> За значки дают рубли, открывают вещи и краску для машин. Старые заслуги тоже зачтутся. Из карточки можно перейти к нужному таланту и отметить его на дереве.</p><p><strong>Шесть веток, 36 талантов.</strong> Дом, кухня, работа, кино и игры, близкие, гараж. Практика растёт за обед у плиты, прогулку с собакой, победу в игре и даже переклейку обоев. В «Сочетаниях» видно, что у тебя уже работает вместе.</p><p><strong>У трёх старых веток появились вершины.</strong> «Профсоюз 420» утраивает следующую успешную оплату. «Утро подождёт» возвращает два хода. «Хрен остановишь» возвращает всё потраченное на удачный микс и утраивает мастерство.</p><p><strong>Теперь кино окупается.</strong> С «Билетами у Зои» первая премьера за вечер приносит 75&nbsp;₽ на своём телике или 180&nbsp;₽ в кинозале. С «Рублёвым кубком» первая победа в игре стоит 140&nbsp;₽, с новым рекордом 280&nbsp;₽. Дальше можно вернуть ход за премьеру и победу в один вечер.</p></div><div class="album" role="group" aria-label="Таланты"><div class="strip"><figure class="slide" data-line="35"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Шесть веток увлечений"><img draggable="false" width="1440" height="900" loading="lazy" decoding="async" alt="Шесть веток увлечений" src="2107b24bc1c1b579.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Шесть веток увлечений</figcaption></figure><figure class="slide" data-line="37"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Три знакомых дерева"><img draggable="false" width="1440" height="900" loading="lazy" decoding="async" alt="Три знакомых дерева" src="0df8528274d56470.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Три знакомых дерева</figcaption></figure><figure class="slide" data-line="36"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Вершина «Утро подождёт»"><img draggable="false" width="1366" height="811" loading="lazy" decoding="async" alt="Вершина «Утро подождёт»" src="3f87e0e7a9810f1d.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Вершина «Утро подождёт»</figcaption></figure><figure class="slide" data-line="34"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Значок за заботу о зверушках"><img draggable="false" width="1440" height="900" loading="lazy" decoding="async" alt="Значок за заботу о зверушках" src="dc51f1836f68c9cf.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Значок за заботу о зверушках</figcaption></figure></div><div class="advance"><button type="button" data-move="-1" aria-label="Предыдущий кадр"><svg class="i left" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m15 5-7 7 7 7"/></svg></button><div><span class="count">1 из 4</span> <span class="caption" aria-live="polite">Шесть веток увлечений</span></div><button type="button" data-move="1" aria-label="Следующий кадр"><svg class="i right" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m9 5 7 7-7 7"/></svg></button></div></div></section><section class="letter" id="collection" aria-labelledby="title-collection"><div class="writing"><h2 tabindex="-1" id="title-collection">Кто тут опять дымил</h2><p><strong>Гриндеры переехали в «Снарягу».</strong> Шесть базовых моделей доступны сразу, ещё шесть открываются по уровням. Один бесплатный «ЖЭКпот» лежит в бутафорской розетке. Старый гриндер при тебе.</p><p><strong>Попасть сигой в бутылку стало проще.</strong> Удачное отпускание засчитается и с небольшой погрешностью. Бульбик с готовой дыркой больше не надо перекладывать между руками. При возврате к столу продолжаешь ту же порцию.</p><p><strong>В коллекции 16 редких сортов.</strong> «Корона» стоит 10&nbsp;000&nbsp;₽ за грамм. Нужны 30-й уровень, 18 вложенных очков в ветке миксователя и значок «Баночный вклад» за восемь разных крышек. Саня узнал цену и спросил, нет ли у нас вакансий.</p><p><strong>Запах свой в каждой комнате.</strong> В «Воздухе дома» видны шкала и шанс жалобы. Работают форточка, вентилятор, благовония и две вытяжки. Если соседи достучатся до участкового Носова, жди визита и штрафа.</p></div><div class="album" role="group" aria-label="Снаряга"><div class="strip"><figure class="slide" data-line="39"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Клавиатура и хват на подоконнике"><img draggable="false" width="1366" height="768" loading="lazy" decoding="async" alt="Клавиатура и хват на подоконнике" src="e418ee0b0a44ebdd.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Клавиатура и хват на подоконнике</figcaption></figure><figure class="slide" data-line="40"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Самая дорогая банка"><img draggable="false" width="1440" height="900" loading="lazy" decoding="async" alt="Самая дорогая банка" src="b1a4d8d166076c79.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Самая дорогая банка</figcaption></figure><figure class="slide" data-line="38"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Гриндеры в «Снаряге»"><img draggable="false" width="1280" height="810" loading="lazy" decoding="async" alt="Гриндеры в «Снаряге»" src="bc0b191d4d82131b.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Гриндеры в «Снаряге»</figcaption></figure><figure class="slide" data-line="41"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Проверяем воздух у форточки"><img draggable="false" width="1366" height="811" loading="lazy" decoding="async" alt="Проверяем воздух у форточки" src="863b3ffbaf6bbe58.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Проверяем воздух у форточки</figcaption></figure></div><div class="advance"><button type="button" data-move="-1" aria-label="Предыдущий кадр"><svg class="i left" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m15 5-7 7 7 7"/></svg></button><div><span class="count">1 из 4</span> <span class="caption" aria-live="polite">Клавиатура и хват на подоконнике</span></div><button type="button" data-move="1" aria-label="Следующий кадр"><svg class="i right" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m9 5 7 7-7 7"/></svg></button></div></div></section><section class="letter" id="friends" aria-labelledby="title-friends"><div class="writing"><h2 tabindex="-1" id="title-friends">Кто там стучит</h2><p><strong>Скеб и Скебоб всё ещё разные личности.</strong> Скебоб отжимает подушку, Скеб пришёл по 228-й. У майора есть час, предложение дружбы и вопросы про Саню. Две развязки, диктофон и архив услышанного. Решение можно поменять до последнего сообщения.</p><p><strong>В «Подъезде» выбирают пять лучших хат недели.</strong> Пригласи друга по ключу или выставь хату на голосование. Оставь штамп в гостевой книге, забери магнит. У призовых мест свои приколы, вплоть до золотого матраса. Гости увидят обстановку, переписка и деньги останутся при тебе.</p><p><strong>У всех пяти мест свои призы.</strong> Золотой матрас, Серебряный пульт, Бронзовый хинкаль, Орден двух тапок и Кубок «Ну я на минутку». Хинкаль можно надкусить, а на золотом матрасе кого-то растолкать.</p><p><strong>У мебели накопилось.</strong> Когда накроет, к разговору подключаются холодильник, лампа, телевизор и ковёр. Ещё в гости заходят соседи. И у каждого к тебе своя маленькая просьба.</p><p><strong>Сними своё кино.</strong> Возьми три фотографии с разных вечеров, комп и талант «Монтажёр от бога». Поменяй порядок, получишь другую историю. Покажи кассету Шурику или повесь лучший снимок на стену.</p></div><div class="album" role="group" aria-label="Подъезд"><div class="strip"><figure class="slide" data-line="42"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Майор Хермундирович у двери"><img draggable="false" width="1140" height="755" loading="lazy" decoding="async" alt="Майор Хермундирович у двери" src="cdd95b04a146dea4.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Майор Хермундирович у двери</figcaption></figure><figure class="slide" data-line="43"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Пять лучших квартир недели"><img draggable="false" width="1320" height="820" loading="lazy" decoding="async" alt="Пять лучших квартир недели" src="c80104422e12ef12.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Пять лучших квартир недели</figcaption></figure><figure class="slide" data-line="44"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Трофеи с характером"><img draggable="false" width="1360" height="860" loading="lazy" decoding="async" alt="Трофеи с характером" src="aaa1d9da5292682f.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Трофеи с характером</figcaption></figure><figure class="slide" data-line="45"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Холодильник наконец выговорился"><img draggable="false" width="1360" height="860" loading="lazy" decoding="async" alt="Холодильник наконец выговорился" src="0778786a70b056f2.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Холодильник наконец выговорился</figcaption></figure><figure class="slide" data-line="46"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Домашняя кассета из трёх вечеров"><img draggable="false" width="390" height="844" loading="lazy" decoding="async" alt="Домашняя кассета из трёх вечеров" src="c391d2116e3314d4.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Домашняя кассета из трёх вечеров</figcaption></figure></div><div class="advance"><button type="button" data-move="-1" aria-label="Предыдущий кадр"><svg class="i left" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m15 5-7 7 7 7"/></svg></button><div><span class="count">1 из 5</span> <span class="caption" aria-live="polite">Майор Хермундирович у двери</span></div><button type="button" data-move="1" aria-label="Следующий кадр"><svg class="i right" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m9 5 7 7-7 7"/></svg></button></div></div></section><section class="letter" id="controls" aria-labelledby="title-controls"><div class="writing"><h2 tabindex="-1" id="title-controls">Ещё пять минут, и точно спать</h2><p><strong>Девять дел на вечер.</strong> Нажми «Закрепить» и поставь любимое занятие на большую кнопку. По умолчанию там «Кайфануть». На клавиатуре V открывает все дела, B запускает любимое, E всегда ведёт к перекуру.</p><p><strong>Руки помнят.</strong> Ходи на WASD или стрелках. Q выбирает ближайший предмет, пробел отвечает за действие и хват. Shift подключает вторую руку, Z замедляет движение. Нажми на портрет, чтобы сменить наколки и кольца. Герой у окна больше не мешает нажать на подоконник.</p><p><strong>Ещё 209 реплик и 68 новых звуков.</strong> Поездки, замки, кухня, телефон и двор звучат по-своему. Закрывай меню, герой договорит. В фонотеке уже 718 записей. У рассказчика есть закладки, анекдоты категории Б и свои версии того, что у тебя в башке.</p><p><strong>Сохранили старые вечера.</strong> Ускорили повторную загрузку, поправили восстановление звука после обрыва сети и защитили выбор в двух открытых вкладках. Для переезда на другое устройство выгрузи полное сохранение.</p></div><div class="album" role="group" aria-label="Управление"><div class="strip"><figure class="slide" data-line="47"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Девять планов на вечер"><img draggable="false" width="1440" height="900" loading="lazy" decoding="async" alt="Девять планов на вечер" src="6c18d72273c7aa7b.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Девять планов на вечер</figcaption></figure><figure class="slide" data-line="48"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Украшения и руки героя"><img draggable="false" width="390" height="844" loading="lazy" decoding="async" alt="Украшения и руки героя" src="8fa79170bde9a884.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Украшения и руки героя</figcaption></figure><figure class="slide" data-line="50"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Голосовые Сани в обновлённом телефоне"><img draggable="false" width="1366" height="811" loading="lazy" decoding="async" alt="Голосовые Сани в обновлённом телефоне" src="00c1c10ce0ad1576.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Голосовые Сани в обновлённом телефоне</figcaption></figure><figure class="slide" data-line="49"><button type="button" class="enlarge" aria-label="Открыть на весь экран. Рассказчик и анекдоты категории Б"><img draggable="false" width="780" height="1328" loading="lazy" decoding="async" alt="Рассказчик и анекдоты категории Б" src="ee0fe11b3694fcc9.webp"><span class="expand"><svg class="i zoom" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></button><figcaption>Рассказчик и анекдоты категории Б</figcaption></figure></div><div class="advance"><button type="button" data-move="-1" aria-label="Предыдущий кадр"><svg class="i left" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m15 5-7 7 7 7"/></svg></button><div><span class="count">1 из 4</span> <span class="caption" aria-live="polite">Девять планов на вечер</span></div><button type="button" data-move="1" aria-label="Следующий кадр"><svg class="i right" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m9 5 7 7-7 7"/></svg></button></div></div></section></article><footer><svg class="point" viewBox="0 0 56 22" aria-hidden="true"><path d="M2 11h16m20 0h16M18 11l10-8 10 8-10 8z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="m24 11 4-3 4 3-4 3Z" fill="currentColor"/></svg><h2>Как забрать ключ</h2><p>Играл раньше? Открой игру в том же браузере или с той же иконки на экране «Домой». В настройках нажми «Проверить обновления», затем «Перезапустить игру» и «Продолжить». Данные браузера оставь на месте.</p><div class="actions"><a class="open" href="https://rodefkind-droid.github.io/five-more-evenings/hall.html" rel="noreferrer">Играть<svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a><button type="button" id="share"><svg class="i copy" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg><span>Скопировать пост</span></button><button type="button" id="copyFull">Весь текст</button></div><p role="status" id="feedback"></p><a class="toTop" href="#begin">К началу письма</a><textarea hidden id="short" readonly>Скебоб получил жильё раньше тебя. И теперь живёт у тебя.
+
+Кайфарики, с Новым годом! В «Ещё пять минут» всем выдаём мансарду. Кто играл до обновления, забирайте ещё 5 000 ₽ в старом сохранении.
+
+Можно купить дом, угробить ползарплаты на покраску тачки, замутить с кем-нибудь в Трындере и открыть свой ПВЗ. А можно в три ночи жарить яичницу в золотой кухне, пока шпиц Буся в бабушкином свитере орёт, что ей надо срать.
+
+Все 50 изменений, 50 кадров из игры и поздравление рассказчика
+https://rodefkind-droid.github.io/five-more-evenings/key/
+
+Играл раньше? Открывай со своей привычной иконки или в том же браузере. Жми «Продолжить». Браузер внутри Telegram может не увидеть старое сохранение.
+
+Играть
+https://rodefkind-droid.github.io/five-more-evenings/hall.html</textarea><textarea hidden id="backup" aria-label="Текст для копирования" readonly>Ещё пять минут. Ключ от мансарды
+
+С Новым годом, кайфарики! Скебоб принёс ключ от мансарды. Как эта птица, блядь, обошла очередь на жильё?
+
+1. Комната в подарок всем. Если уже играл, нажми «Продолжить». В старом сохранении тебя ждут ещё 5 000 ₽. Закончи начатое дело, вернись в комнату и загляни в конверт.
+
+У тебя теперь лапы
+
+2. Скебоб остаётся. Позови Шурика и устрой им удачный совместный перекур. Шурик пойдёт домой налегке. Птица уже здесь живёт, просто вы с ней это ещё не обсуждали.
+
+3. У Джонса своя история. Десять игровых дней, четыре сцены и тихое место у батареи. Если он давно у тебя и дата покупки потерялась, отсчёт пойдёт с обновления. Почаще с ним сиди.
+
+4. В магазине откроются «Питомцы». После истории Джонса выбирай из 24 зверят. Корги Элли уже спёрла тапок, шпиц Буся поёт в расчёску. Ещё есть лохматая Хана, кошка Рупи, рыжий Богдан, шесть скебобов и черепаха Загрузка. Можешь взять нескольких и выбрать, кто займёт лежанку.
+
+5. Скебобов теперь целая стая. Диджей Клёв чистит винил пузом, Палыч ставит двойки газетам, Пультмен вырубает футбол перед голом. В компанию к ним можно забрать Крышкина, Флекса и Киселя. Шуриков Скебоб в эту шестёрку не входит.
+
+6. Голод у каждого свой. Раздай корм сразу всем или наполни одну миску. Если на счету хрен да маленько, Зоя раз за вечер подкинет каждому по горсти. Скебобу сгодятся и семечки.
+
+7. В шкафу 11 нарядов. Ушанка «Чё?», олимпийка «Три сосиски», бабушкин свитер. Крути питомца на примерке. Наряд покупаешь один раз, одеть в него можно всю банду.
+
+8. Перед сном собакам надо во двор. Выводи сразу всех. Пройди три точки на снегу, обнюхай морковку или поищи мяч, потом вытри лапы у подъезда. Маршрут меняется. Ходы останутся при тебе. Если отвлечёшься, в этот же вечер можно продолжить с того же места.
+
+Жрать подано
+
+9. На кухне 16 продуктов и 12 рецептов. В холодильнике видно, что испортится первым. На столе моешь, чистишь и режешь. У плиты мешаешь, разбиваешь яйца, ловишь момент, чтобы перевернуть. У каждого блюда свой порядок.
+
+10. Теперь продукты можно спасти. «Северный полюс» даёт новым продуктам два лишних вечера свежести. С талантом «Заточил об кружку» кухня простит один кривой жест за блюдо. Даже на последнем блине.
+
+11. Суп дождётся. Можно отойти и вернуться к тому же шагу. А когда готовить уже заебало, есть доставка. С талантом «Завтра доем» одна готовка даёт две порции. В холодильник влезают три готовых блюда, каждое хранится три вечера.
+
+12. Талант «И хвостатому». С ним за первый домашний обед вечером получаешь корм. С «Двумя шавами на вынос» сосед платит 120 ₽ за первое идеальное блюдо. Купишь машину, развезёшь за 240 ₽.
+
+Как мы разъехались
+
+13. В квартире до 12 комнат. Иди в дверь, переходи по коридору, поднимайся по лестнице. На плане видно, где ты и куда ведёт проход. Кровать вместе с матрасом наконец можно утащить из спальни.
+
+14. Восемь домов от 100 000 до 10 000 000 ₽. От одноэтажного домика до особняка в четыре этажа. В самом большом доме 12 помещений с гаражом. Квартиру можешь оставить себе. Получится 24 комнаты на два адреса.
+
+15. Коробки можно разбирать по одной. Если продашь хату вместе с вещами, мебель останется покупателю. А можешь перевезти хоть один стул, хоть всё сразу. Вещи, которым не хватило места, подождут в коробках. Перед подписью проверь список и сумму. Обратной сделки нет.
+
+16. Можно жить на две хаты. С талантом «Ключ под ковриком» каждая комната в оставленной квартире приносит по 120 ₽ в реальные сутки. Ключ и доступ ко всем вещам у тебя.
+
+17. На барахолку приехало 180 вещей. С пятого по тридцатый уровень каждые пять уровней открывается ещё по 30. У 24 особых предметов свои условия. В карточке видно, каких заслуг пока не хватает.
+
+18. Бабушкин ремонт теперь по желанию. Меняй обои, пол, шторы, батарею, люстру и температуру света в каждой комнате. Купленное ставь повторно бесплатно. Таланты позволяют хранить до трёх образцов и разом применить один ко всей квартире или дому.
+
+В гараже свет горит
+
+19. Сначала проверь, есть ли у дома гараж. Самый дешёвый дом с гаражом стоит 195 000 ₽. С ним откроется автосалон. Там 20 машин от 20 000 до 5 000 000 ₽, 16 расцветок и возможность собрать целый автопарк. За часть красок придётся побиться.
+
+20. Чужой маляр берёт дорого. Учи «Сосед в малярке», он собьёт цену покраски вдвое. Сработает даже на перламутре. Взял «Жигуль» за двадцатку, выкрасил. Теперь в пробке стоит ювелирное изделие.
+
+21. Три маршрута, три повода материться. В порту забирай коробки и объезжай конусы, на Стрелке лови световые круги, на последней трассе проходи ворота. Где-то важнее багажник, где-то управляемость или разгон. За чистый проезд доплачивают.
+
+22. Каско от Палыча. С этим талантом первый сбитый конус за заезд прощается. Наконец-то в этой стране хоть что-то застраховано.
+
+Трындер и прочие чувства
+
+23. Достань телефон. Он открывается посередине экрана. Здесь Трындер, Шурик и Саня. Записки с двери уехали в «Ещё». Вечер можно провести и без созвона с дедом.
+
+24. 300 анкет, 839 фоток. Сначала показываем девушек. В фильтрах есть парни и все сразу. Листай фотографии, ставь лайк или смахивай влево. Лайк может остаться без ответа. Взаимность иногда приходит позже.
+
+25. Пиши своими словами. Или выбирай готовый ответ. Одни готовы спорить про «Хероев» до утра. Другие терпеть не могут ни телик, ни дым. В чате всплывают любимые игры, фильмы, еда, интерьер и то, что ты вчера пообещал.
+
+26. Можно стать парой. Нажми на сердечки и посмотри, как идут дела. Симпатия и доверие меняются даже после признания. За хамство можно улететь в вечный бан. Пока общение только в переписке, без встреч и голосовух.
+
+27. Вместе по сети. С этим талантом сыграй в любимую игру своей пары, посмотри фильм или приготовь любимое блюдо. Расскажи, как вышло. За тёплый ответ раз за вечер получишь три мастерства и успокоишь нервы.
+
+Жопа тоже трудоустроена
+
+28. У четырёх профессий по 32 разряда. Старый максимум стал восьмым, стаж на месте. У каждой работы по шесть вариантов смен. Меняются задания, цифры и сложность. За авралы и связки платят больше. Для постоянной надбавки пройди заказ с продолжением.
+
+29. Планку стажа подняли в 25 раз. Даже если задротить всю неделю, за семь активных дней выше шестнадцатого разряда не прыгнуть. На последний нужны 3 975 отметок, 21 активный день и 50 часов в игре. Лишние отметки сохраняются.
+
+30. За компьютером есть биржа «Дома сижу». Ищи чужую деталь на карточке, чини сеть, собирай вывески по пикселям или проверяй счета. Заказ идёт в три этапа. Поставь стул «Пятый ролик» у компа, сядь и получай доплату.
+
+31. Куда воткнул комп, там и офис. Компьютер в кабинете приносит ещё 15% с заказов. Радиола в студии даёт 18% за эфир. А если перед сменой потренироваться в спортзале, за вечер можно взять ещё одну оплачиваемую работу.
+
+32. Свои ПВЗ, мастерская, монтажка и радио. У каждого дела десять ступеней. Выбирай между доплатой за смены и вложением в дело. Для верхней ступени нужны 55 часов игры, 21 активный день, 30-й разряд, 11 значков по профессии и три профильные вещи в комнате.
+
+33. Деньги приходят раз в реальные сутки. За время отсутствия накопится до семи выплат. Наградная мебель и таланты влияют на выручку. Лечь спать двенадцать раз подряд можно. Бухгалтерия тоже так пробовала.
+
+Прокачал одно, пригодилось в другом
+
+34. У кубка 384 достижения. За значки дают рубли, открывают вещи и краску для машин. Старые заслуги тоже зачтутся. Из карточки можно перейти к нужному таланту и отметить его на дереве.
+
+35. Шесть веток, 36 талантов. Дом, кухня, работа, кино и игры, близкие, гараж. Практика растёт за обед у плиты, прогулку с собакой, победу в игре и даже переклейку обоев. В «Сочетаниях» видно, что у тебя уже работает вместе.
+
+36. У трёх старых веток появились вершины. «Профсоюз 420» утраивает следующую успешную оплату. «Утро подождёт» возвращает два хода. «Хрен остановишь» возвращает всё потраченное на удачный микс и утраивает мастерство.
+
+37. Теперь кино окупается. С «Билетами у Зои» первая премьера за вечер приносит 75 ₽ на своём телике или 180 ₽ в кинозале. С «Рублёвым кубком» первая победа в игре стоит 140 ₽, с новым рекордом 280 ₽. Дальше можно вернуть ход за премьеру и победу в один вечер.
+
+Кто тут опять дымил
+
+38. Гриндеры переехали в «Снарягу». Шесть базовых моделей доступны сразу, ещё шесть открываются по уровням. Один бесплатный «ЖЭКпот» лежит в бутафорской розетке. Старый гриндер при тебе.
+
+39. Попасть сигой в бутылку стало проще. Удачное отпускание засчитается и с небольшой погрешностью. Бульбик с готовой дыркой больше не надо перекладывать между руками. При возврате к столу продолжаешь ту же порцию.
+
+40. В коллекции 16 редких сортов. «Корона» стоит 10 000 ₽ за грамм. Нужны 30-й уровень, 18 вложенных очков в ветке миксователя и значок «Баночный вклад» за восемь разных крышек. Саня узнал цену и спросил, нет ли у нас вакансий.
+
+41. Запах свой в каждой комнате. В «Воздухе дома» видны шкала и шанс жалобы. Работают форточка, вентилятор, благовония и две вытяжки. Если соседи достучатся до участкового Носова, жди визита и штрафа.
+
+Кто там стучит
+
+42. Скеб и Скебоб всё ещё разные личности. Скебоб отжимает подушку, Скеб пришёл по 228-й. У майора есть час, предложение дружбы и вопросы про Саню. Две развязки, диктофон и архив услышанного. Решение можно поменять до последнего сообщения.
+
+43. В «Подъезде» выбирают пять лучших хат недели. Пригласи друга по ключу или выставь хату на голосование. Оставь штамп в гостевой книге, забери магнит. У призовых мест свои приколы, вплоть до золотого матраса. Гости увидят обстановку, переписка и деньги останутся при тебе.
+
+44. У всех пяти мест свои призы. Золотой матрас, Серебряный пульт, Бронзовый хинкаль, Орден двух тапок и Кубок «Ну я на минутку». Хинкаль можно надкусить, а на золотом матрасе кого-то растолкать.
+
+45. У мебели накопилось. Когда накроет, к разговору подключаются холодильник, лампа, телевизор и ковёр. Ещё в гости заходят соседи. И у каждого к тебе своя маленькая просьба.
+
+46. Сними своё кино. Возьми три фотографии с разных вечеров, комп и талант «Монтажёр от бога». Поменяй порядок, получишь другую историю. Покажи кассету Шурику или повесь лучший снимок на стену.
+
+Ещё пять минут, и точно спать
+
+47. Девять дел на вечер. Нажми «Закрепить» и поставь любимое занятие на большую кнопку. По умолчанию там «Кайфануть». На клавиатуре V открывает все дела, B запускает любимое, E всегда ведёт к перекуру.
+
+48. Руки помнят. Ходи на WASD или стрелках. Q выбирает ближайший предмет, пробел отвечает за действие и хват. Shift подключает вторую руку, Z замедляет движение. Нажми на портрет, чтобы сменить наколки и кольца. Герой у окна больше не мешает нажать на подоконник.
+
+49. Ещё 209 реплик и 68 новых звуков. Поездки, замки, кухня, телефон и двор звучат по-своему. Закрывай меню, герой договорит. В фонотеке уже 718 записей. У рассказчика есть закладки, анекдоты категории Б и свои версии того, что у тебя в башке.
+
+50. Сохранили старые вечера. Ускорили повторную загрузку, поправили восстановление звука после обрыва сети и защитили выбор в двух открытых вкладках. Для переезда на другое устройство выгрузи полное сохранение.
+
+Играл раньше? Открой игру в том же браузере или с той же иконки на экране «Домой». В настройках нажми «Проверить обновления», затем «Перезапустить игру» и «Продолжить». Данные браузера оставь на месте.
+
+Посмотреть все кадры
+https://rodefkind-droid.github.io/five-more-evenings/key/
+
+Забрать ключ
+https://rodefkind-droid.github.io/five-more-evenings/hall.html</textarea></footer></main><dialog id="large" aria-label="Все кадры обновления"><div class="dhead"><strong id="series"></strong></div><button type="button" class="exit" aria-label="Закрыть просмотр"><svg class="i close" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m5 5 14 14m0-14L5 19"/></svg></button><button type="button" class="magnify" aria-pressed="false" aria-label="Увеличить снимок"><svg class="i plus" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6"/><path class="up" d="M10 7v6"/></svg></button><div class="scope" role="region" aria-label="Снимок крупным планом" tabindex="0"></div><div class="advance"><button type="button" data-move="-1" aria-label="Предыдущий кадр"><svg class="i left" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m15 5-7 7 7 7"/></svg></button><div><span class="count">1 из 1</span> <span class="caption" aria-live="polite"></span></div><button type="button" data-move="1" aria-label="Следующий кадр"><svg class="i right" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m9 5 7 7-7 7"/></svg></button></div><div id="inside" tabindex="0" role="region" aria-label="Подробности обновления"></div><button class="jump" type="button">Читать раздел</button></dialog><script>(() => {
+  const $ = (sel, el = document) => el.querySelector(sel),
+    $$ = (sel, el = document) => Array.from(el.querySelectorAll(sel));
+  const overlay = $("#large"),
+    scope = $(".scope", overlay),
+    magnify = $(".magnify", overlay),
+    stack = $("#stack");
+  const albums = $$(".album"),
+    pics = $$(".slide img");
+  const mod = (n, m) => ((n % m) + m) % m;
+  const overlayOpen = () => overlay.hasAttribute("open");
+  let source = null,
+    active = 0,
+    zoomed = false,
+    closing = false;
+  const globalButtons = $$(".enlarge");
+  const fullText = [...$$(".first p:not(.greeting)"), ...$$(".writing p")];
+  const inside = $("#inside");
+  const moveTo = (node, i) => {
+    node.scrollLeft = node.clientWidth * i;
+  };
+  const locationOf = (node) =>
+    Math.max(
+      0,
+      Math.min(
+        node.children.length - 1,
+        Math.round(node.scrollLeft / Math.max(1, node.clientWidth)),
+      ),
+    );
+  const label = (root, i, n, title) => {
+    const count = $(".count", root),
+      cap = $(".caption", root);
+    if (count.textContent !== i + 1 + " из " + n)
+      count.textContent = i + 1 + " из " + n;
+    if (cap.textContent !== title) cap.textContent = title;
+  };
+  function track(element, step, sync) {
+    let drag = null,
+      skip = false,
+      raf = 0;
+    element.addEventListener(
+      "scroll",
+      () => {
+        if (raf || drag?.moved) return;
+        raf = requestAnimationFrame(() => {
+          raf = 0;
+          if (!drag?.moved && element.clientWidth) sync(locationOf(element));
+        });
+      },
+      { passive: true },
+    );
+    element.addEventListener("dragstart", (e) => e.preventDefault());
+    element.addEventListener("pointerdown", (e) => {
+      skip = false;
+      if (
+        e.pointerType !== "mouse" ||
+        e.button !== 0 ||
+        !e.isPrimary ||
+        (element === scope ? zoomed : stack.checked)
+      )
+        return;
+      drag = {
+        id: e.pointerId,
+        x: e.clientX,
+        y: e.clientY,
+        initial: locationOf(element),
+        at: element.scrollLeft,
+        moved: false,
+      };
+    });
+    element.addEventListener("pointermove", (e) => {
+      if (drag?.id !== e.pointerId || !(e.buttons & 1)) return;
+      const dx = drag.x - e.clientX;
+      if (!drag.moved) {
+        if (Math.abs(dx) < 6 || Math.abs(e.clientY - drag.y) > Math.abs(dx))
+          return;
+        element.setPointerCapture(e.pointerId);
+        drag.moved = skip = true;
+        element.classList.add("dragging");
+      }
+      element.scrollLeft = drag.at + dx;
+    });
+    function end(e) {
+      if (!drag || drag.id !== e.pointerId) return;
+      const { initial, x, moved } = drag;
+      drag = null;
+      if (!moved) return;
+      element.classList.remove("dragging");
+      const dx = x - e.clientX;
+      const offset =
+        e.type === "pointerup" &&
+        Math.abs(dx) > Math.min(56, element.clientWidth * 0.12)
+          ? Math.sign(dx)
+          : 0;
+      step(initial + offset);
+    }
+    for (const type of ["pointercancel", "pointerup", "lostpointercapture"])
+      element.addEventListener(type, end);
+    element.addEventListener(
+      "click",
+      (e) => {
+        if (skip && e.detail) {
+          skip = false;
+          e.preventDefault();
+          e.stopImmediatePropagation();
+        }
+      },
+      true,
+    );
+  }
+  function keys(root, handler) {
+    root.addEventListener("keydown", (e) => {
+      if (e.altKey || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      if (root === overlay && zoomed && e.target === scope) {
+        const v = {
+          ArrowLeft: [-1, 0],
+          ArrowRight: [1, 0],
+          ArrowUp: [0, -1],
+          ArrowDown: [0, 1],
+        }[e.key];
+        if (v) {
+          e.preventDefault();
+          const b = scope.children[active];
+          b.scrollBy((v[0] * b.clientWidth) / 6, (v[1] * b.clientHeight) / 6);
+        }
+        return;
+      }
+      if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+        e.preventDefault();
+        handler(e.key === "ArrowRight" ? 1 : -1, true);
+      }
+    });
+    for (const btn of $$("[data-move]", root))
+      btn.addEventListener("click", () =>
+        handler(Number(btn.dataset.move), false),
+      );
+  }
+  const locals = albums.map((a) => {
+    const strip = $(".strip", a),
+      buttons = $$(".enlarge", a);
+    let index = 0;
+    const sync = (i) => {
+      index = i;
+      buttons.forEach(
+        (b, k) => (b.tabIndex = stack.checked || k === i ? 0 : -1),
+      );
+      label(a, i, buttons.length, $("img", buttons[i]).alt);
+    };
+    const select = (i) => {
+      i = mod(i, buttons.length);
+      sync(i);
+      if (!stack.checked) moveTo(strip, i);
+    };
+    for (const b of buttons)
+      b.addEventListener("click", () => open(globalButtons.indexOf(b), b));
+    keys(a, (d, byKey) => {
+      const was = document.activeElement;
+      if (stack.checked) {
+        if (buttons.includes(was))
+          buttons[mod(buttons.indexOf(was) + d, buttons.length)].focus();
+        return;
+      }
+      select(index + d);
+      if (byKey && buttons.includes(was))
+        buttons[index].focus({ preventScroll: true });
+    });
+    track(strip, select, (i) => {
+      if (!stack.checked) sync(i);
+    });
+    return { align: () => select(index), select };
+  });
+  function settle() {
+    document.body.classList.toggle("stacking", stack.checked);
+    locals.forEach((l) => l.align());
+  }
+  stack.addEventListener("change", settle);
+  function zoom(isOn) {
+    zoomed = isOn;
+    overlay.classList.toggle("zoomed", zoomed);
+    magnify.setAttribute("aria-pressed", String(zoomed));
+    magnify.setAttribute(
+      "aria-label",
+      zoomed ? "Обычный размер" : "Увеличить снимок",
+    );
+    const b = scope.children[active];
+    if (!b) return;
+    b.scrollTop = zoomed ? (b.scrollHeight - b.clientHeight) / 2 : 0;
+    b.scrollLeft = zoomed ? (b.scrollWidth - b.clientWidth) / 2 : 0;
+  }
+  function status(i) {
+    if (!overlayOpen()) return;
+    active = i;
+    let picture = pics[i],
+      ab = picture.closest(".album");
+    $("#series").textContent = ab.getAttribute("aria-label");
+    label(overlay, i, pics.length, picture.alt);
+    const line = Number(picture.closest(".slide").dataset.line);
+    inside.dataset.line = String(line);
+    inside.replaceChildren(fullText[line - 1].cloneNode(true));
+    inside.scrollTop = 0;
+
+    // The viewer keeps just the current photo and its two neighbours on each side.
+    for (const [k, b] of Array.from(scope.children).entries()) {
+      b.setAttribute("aria-hidden", String(k !== i));
+      if (Math.abs(i - k) > 2) {
+        if (b.firstChild) b.firstChild.remove();
+      } else if (!b.firstChild) {
+        let photo = new Image();
+        photo.alt = pics[k].alt;
+        photo.className = "photo";
+        photo.draggable = false;
+        photo.height = Number(pics[k].getAttribute("height"));
+        photo.width = Number(pics[k].getAttribute("width"));
+        photo.src = pics[k].src;
+        b.append(photo);
+      }
+    }
+  }
+  function show(i) {
+    if (zoomed) zoom(false);
+    i = mod(i, pics.length);
+    status(i);
+    moveTo(scope, i);
+  }
+  function open(i, b) {
+    if (overlayOpen()) return;
+    closing = false;
+    source = b;
+    if (!scope.children.length) {
+      const frag = document.createDocumentFragment();
+      pics.forEach(() => {
+        const b = document.createElement("div");
+        b.className = "pane";
+        frag.append(b);
+      });
+      scope.append(frag);
+    }
+    if (overlay.showModal) overlay.showModal();
+    else overlay.setAttribute("open", "");
+    document.documentElement.classList.add("locked");
+    show(i);
+    $(".exit", overlay).focus({ preventScroll: true });
+  }
+  function finish() {
+    if (!source) return;
+    const trigger = source;
+    source = null;
+    document.documentElement.classList.remove("locked");
+    zoom(false);
+    for (const pane of scope.children) pane.replaceChildren();
+    if (closing) {
+      const a = pics[active].closest(".album");
+      locals[albums.indexOf(a)].select($$("img", a).indexOf(pics[active]));
+      const section = a.closest(".letter");
+      section.scrollIntoView({ block: "start" });
+      $("h2", section).focus({ preventScroll: true });
+    } else trigger.focus({ preventScroll: true });
+  }
+  function dismiss(jump = false) {
+    closing = jump;
+    if (overlay.close) overlay.close();
+    else {
+      overlay.removeAttribute("open");
+      finish();
+    }
+  }
+  overlay.addEventListener("close", finish);
+  overlay.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !overlay.close) dismiss();
+  });
+  overlay.addEventListener("click", (e) => {
+    if (e.target !== overlay || !e.detail) return;
+    const r = overlay.getBoundingClientRect();
+    if (
+      e.clientX < r.left ||
+      e.clientY < r.top ||
+      e.clientX > r.right ||
+      e.clientY > r.bottom
+    )
+      dismiss();
+  });
+  track(scope, show, (i) => {
+    if (!zoomed && i !== active) status(i);
+  });
+  keys(overlay, (d) => show(active + d));
+  magnify.addEventListener("click", () => zoom(!zoomed));
+  scope.addEventListener("click", (e) => {
+    if (zoomed) {
+      zoom(false);
+      return;
+    }
+    const r = scope.getBoundingClientRect();
+    show(active + (e.clientX - r.left < r.width * 0.42 ? -1 : 1));
+  });
+  $(".exit", overlay).addEventListener("click", () => dismiss());
+  $(".jump", overlay).addEventListener("click", () => dismiss(true));
+  $("#allPhotos").addEventListener("click", (e) => open(0, e.currentTarget));
+  let resize;
+  window.addEventListener("resize", () => {
+    cancelAnimationFrame(resize);
+    resize = requestAnimationFrame(() => {
+      settle();
+      if (overlayOpen()) {
+        moveTo(scope, active);
+        if (zoomed) zoom(true);
+      }
+    });
+  });
+  document.documentElement.classList.add("ready");
+  settle();
+  const player = $("#voice"),
+    hit = $(".voice"),
+    out = $("#counter"),
+    tag = $("#tell");
+  player.controls = false;
+  const bars = [19,23,23,6,8,24,22,11,2,2,10,23,22,25,24,22,4,21,21,17,21,6,5,16,22,22,13,16,5,2,18,17,22,8,3,20,22,24,21,4,21,25,25,9].map((n) => {
+    const mark = document.createElement("i");
+    mark.style.height = Math.max(3, Math.min(21, n * 0.63)) + "px";
+    $("#beat").append(mark);
+    return mark;
+  });
+  function redraw() {
+    const d = player.duration || 15.77;
+    const time = (t) => "0:" + String(Math.round(t)).padStart(2, "0");
+    const running = !player.paused && !player.ended;
+    const cmd = player.ended
+      ? "Ещё раз"
+      : running
+        ? "Пауза"
+        : player.currentTime > 0
+          ? "Продолжить"
+          : "Поздравление";
+    tag.textContent = cmd;
+    hit.classList.toggle("playing", running);
+    hit.setAttribute(
+      "aria-label",
+      cmd === "Поздравление" ? "Слушать поздравление" : cmd,
+    );
+    out.textContent =
+      running || (!player.ended && player.currentTime)
+        ? time(player.currentTime) + " из " + time(d)
+        : "Рассказчик, " + time(d);
+    for (let i = 0; i < bars.length; i++)
+      bars[i].classList.toggle(
+        "played",
+        i / bars.length < player.currentTime / d,
+      );
+  }
+  for (const k of ["play", "pause", "ended", "timeupdate", "loadedmetadata"])
+    player.addEventListener(k, redraw);
+  redraw();
+  hit.addEventListener("click", async () => {
+    if (!player.paused) {
+      player.pause();
+      return;
+    }
+    try {
+      if (player.ended) player.currentTime = 0;
+      await player.play();
+    } catch {
+      out.textContent = "Запись недоступна";
+      $(".listen details").open = true;
+    }
+  });
+  const backup = $("#backup"),
+    feedback = $("#feedback");
+  const full = backup.value;
+  for (const el of [$("#share"), $("#copyFull")])
+    el.addEventListener("click", async () => {
+      const value = el.id === "share" ? $("#short").value : full;
+      backup.value = value;
+      let copied = false;
+      try {
+        await navigator.clipboard.writeText(value);
+        copied = true;
+      } catch {}
+      if (!copied) {
+        backup.hidden = false;
+        backup.focus({ preventScroll: true });
+        backup.select();
+        backup.setSelectionRange(0, value.length);
+        try {
+          copied = document.execCommand("copy");
+        } catch {}
+      }
+      feedback.textContent = copied
+        ? el.id === "share"
+          ? "Пост со ссылкой скопирован."
+          : "Скопированы все 50 пунктов."
+        : "Текст выделен. Нажми «Скопировать» в своём браузере.";
+      if (copied) {
+        backup.hidden = true;
+        el.focus({ preventScroll: true });
+      }
+    });
+})();
+</script></body></html>
