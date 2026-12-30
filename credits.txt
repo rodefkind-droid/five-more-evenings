@@ -450,3 +450,312 @@ Our modifications: folded batch normalization into convolution filters, quantize
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+
+Район Москвы. Улицы Бориса Галушкина и Новоалексеевская
+
+© OpenStreetMap contributors. Open Database License 1.0. https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Фрагмент карты на 2026-12-30. Геоданные обработаны для пешеходных маршрутов, дополнены адресами, организациями и растительностью. Для ограждений, опор и живых изгородей использованы дополнительные выборки Overpass за тот же день.
+Файл производной базы в формате JSON доступен по ссылке «Скачать базу карты» в разделе «Как гулять». База распространяется по ODbL 1.0.
+Фасады в игре нарисованы по доступным уличным фотографиям и описаниям домов. Детали и вывески могут отличаться. Все сделки, суммы, названия блюд, отзывы, сотрудники и сюжеты вымышлены.
+Фотографии в альбоме публикуются отдельно от картографических данных на условиях соответствующих лицензий. Для игры использованы уменьшенные копии. Год указывает время съёмки или публикации.
+
+Gennady Grachev (2015). Moscow, Borisa Galushkina Street (20625324834).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Borisa_Galushkina_Street_%2820625324834%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Alkhimov Maxim (2010). Красный дом на Галушкина - panoramio.jpg
+https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9_%D0%B4%D0%BE%D0%BC_%D0%BD%D0%B0_%D0%93%D0%B0%D0%BB%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_panoramio.jpg
+CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+
+Gennady Grachev (2016). Moscow, Borisa Galushkina Street (30593255824).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Borisa_Galushkina_Street_%2830593255824%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Artem Svetlov (2025). Moscow tram 31180 2025-04 Borisa Galushkina Street 71-931 0012.JPG
+https://commons.wikimedia.org/wiki/File:Moscow_tram_31180_2025-04_Borisa_Galushkina_Street_71-931_0012.JPG
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Muscovite20 (2021). Сквер у Городской деловой библиотеки (Алексеевский район).jpg
+https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BA%D0%B2%D0%B5%D1%80_%D1%83_%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B9_%D0%B4%D0%B5%D0%BB%D0%BE%D0%B2%D0%BE%D0%B9_%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B8_%28%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%29.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+Artem Svetlov (2025). Moscow Borisa Galushkina Street 2025-04 0006.JPG
+https://commons.wikimedia.org/wiki/File:Moscow_Borisa_Galushkina_Street_2025-04_0006.JPG
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Gennady Grachev (2016). Moscow, Borisa Galushkina Street (31487577476).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Borisa_Galushkina_Street_%2831487577476%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Artem Svetlov (2015). Moscow Borisa Galushkina Street 7 2015-05 1430678271.jpg
+https://commons.wikimedia.org/wiki/File:Moscow_Borisa_Galushkina_Street_7_2015-05_1430678271.jpg
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Gennady Grachev (2016). Moscow, Prospect Mira and Borisa Galushkina Street (31446432692).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Prospect_Mira_and_Borisa_Galushkina_Street_%2831446432692%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Gennady Grachev (2015). Moscow, Prospect Mira 182 (18996386440).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Prospect_Mira_182_%2818996386440%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Artem Svetlov (2015). Moscow Mira Avenue 184 k2 2015-05 1430678707.jpg
+https://commons.wikimedia.org/wiki/File:Moscow_Mira_Avenue_184_k2_2015-05_1430678707.jpg
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Sergey A. (2019). 20190421 Cosmos Hotel 02.jpg
+https://commons.wikimedia.org/wiki/File:20190421_Cosmos_Hotel_02.jpg
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Gennady Grachev (2015). Moscow, Kosmonavtov Street at the Cosmos Hotel (16594307988).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Kosmonavtov_Street_at_the_Cosmos_Hotel_%2816594307988%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Gennady Grachev (2016). Moscow, Kosmonavtov Street 9, 11, 20 and 16 (31477127451).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Kosmonavtov_Street_9%2C_11%2C_20_and_16_%2831477127451%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+z-pinch (2011). Moscow, Kosmonavtov Street 11 - MIIT student dormitories.jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Kosmonavtov_Street_11_-_MIIT_student_dormitories.jpg
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+
+Gennady Grachev (2015). Moscow, Raketny Boulevard 17 (21247848305).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Raketny_Boulevard_17_%2821247848305%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Gennady Grachev (2016). Moscow, Yaroslavskaya Street and Raketny Boulevard (31414479785).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Yaroslavskaya_Street_and_Raketny_Boulevard_%2831414479785%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Leokand (2023). Улица Константинова.jpg
+https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BB%D0%B8%D1%86%D0%B0_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B0.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+AnatolySmirnov (2021). Основное здание музея "Царь-Макет".jpg
+https://commons.wikimedia.org/wiki/File:%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B5_%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BC%D1%83%D0%B7%D0%B5%D1%8F_%22%D0%A6%D0%B0%D1%80%D1%8C-%D0%9C%D0%B0%D0%BA%D0%B5%D1%82%22.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+Gennady Grachev (2016). Moscow, Kibalchicha Street 1 (31269879892).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Kibalchicha_Street_1_%2831269879892%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Gennady Grachev (2016). Moscow, Kibalchicha Street 4-6 (31343951246).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Kibalchicha_Street_4-6_%2831343951246%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Gennady Grachev (2016). Moscow, Kibalchicha Street 9 (30593252544).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Kibalchicha_Street_9_%2830593252544%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Sergey Ashmarin (2009). Church of Tikhvinkaya Icon of The Theotokos - Moscow, Russia - panoramio.jpg
+https://commons.wikimedia.org/wiki/File:Church_of_Tikhvinkaya_Icon_of_The_Theotokos_-_Moscow%2C_Russia_-_panoramio.jpg
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+
+Gennady Grachev (2015). Moscow, Malomoskovskaya Street 19 and 21 (21059897960).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Malomoskovskaya_Street_19_and_21_%2821059897960%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Gennady Grachev (2016). Moscow, Novoalekseevskaya Street tunnel (30593433364).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Novoalekseevskaya_Street_tunnel_%2830593433364%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Retired electrician (2026). Moscow, Novoalekseevskaya 3A, Mar 2026 01.jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Novoalekseevskaya_3A%2C_Mar_2026_01.jpg
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+
+Retired electrician (2026). Moscow, Novoalekseevskaya 4k1 4k2, Mar 2026 02.jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Novoalekseevskaya_4k1_4k2%2C_Mar_2026_02.jpg
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+
+Retired electrician (2026). Moscow, Novoalekseevskaya 9A (built 1884), Mar 2026 02.jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Novoalekseevskaya_9A_%28built_1884%29%2C_Mar_2026_02.jpg
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+
+Retired electrician (2026). Moscow, Novoalekseevskaya Street, Mar 2026 01.jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Novoalekseevskaya_Street%2C_Mar_2026_01.jpg
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+
+Retired electrician (2026). Moscow, Staroalekseevskaya-Novoalekseevskaya junction, Mar 2026 02.jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Staroalekseevskaya-Novoalekseevskaya_junction%2C_Mar_2026_02.jpg
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+
+Gennady Grachev (2016). Moscow, Novoalekseyevskaya Street 15 (30826530863).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Novoalekseyevskaya_Street_15_%2830826530863%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Gennady Grachev (2016). Moscow, Novoalekseyevskaya Street 22, new apartment block (31559986122).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Novoalekseyevskaya_Street_22%2C_new_apartment_block_%2831559986122%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Адреса заведений для «ООО Хули Нет»
+
+VENOM, Ярославская улица, 21А
+https://venomzone.ru/clubs/vdnh/
+
+Colizeum ВДНХ, улица Космонавтов, 6
+https://colizeumarena.com/blog/club/solizeum-vdnh-kompjuternyj-klub/
+
+1shot Алексеевская, Новоалексеевская улица, 12с1
+https://langame.ru/799448729_computerniy_club_1shot-alekseevskaia_moskva
+
+RAVE by Buster, проспект Мира, 95
+https://ravebybuster.ru/alekseevskaya
+
+RevolVR, улица Космонавтов, 6
+https://www.revolvr.club/
+
+Цветы и шары, улица Бориса Галушкина, 14к1
+https://yandex.com/maps/org/tsvety_i_shary/67957913506/
+
+Хлебкин, улица Бориса Галушкина, 10
+https://yandex.md/maps/org/khlebkin/99608023125/
+
+Маковка, Новоалексеевская улица, 12с1
+https://yandex.com/maps/org/makovka/168705539279/
+
+Мацони, улица Бориса Галушкина, 18
+https://www.afisha.ru/msk/restaurant/matsoni-407411/
+
+World Class Алексеевская, Маломосковская улица, 14
+https://special.worldclass.ru/new/clubs/alekseevskaya
+
+С.С.С.Р. Алексеевская, Новоалексеевская улица, 25
+https://fitness-cccp.ru/clubs/alekseevskaya/
+
+Авто Блеск, улица Константинова, 11А
+https://yandex.com/maps/org/auto_blesk/27815464891/
+
+Ярославская, Ярославская улица, 8к1
+https://yaroslavhotel.com/contacts/
+
+Золотой колос, Ярославская улица, 15к3
+https://www.zkolos.ru/
+
+1 Арт Отель, Староалексеевская улица, 20
+https://1arthotel.ru/
+
+Космос, проспект Мира, 150
+https://moscowvdnh.cosmosgroup.ru/contacts
+
+Уютное подземелье, улица Бориса Галушкина, 26
+https://cozy-dungeon.ru/contacts
+О домах и дворах
+
+Дом 17 на улице Бориса Галушкина. Алексеевский вестник
+https://gazeta-alekseevsky.ru/dom-krasnogo-tsveta-na-ulitse-borisa-galushkina-kapitalno-otremontirovali/
+
+Сквер и фонтан с медвежатами
+https://vm.ru/society/918154-lyubiteli-literatury-poluchili-svoj-skver
+https://www.mos-gaz.ru/press-service/news-moscow/2021/10/05/6038
+
+Новоалексеевская улица, дом 16. Обмеры и описания зданий насосной станции
+https://www.mos.ru/upload/documents/files/523/Novoalekseevskayayld16str81013%2804042021%29.pdf
+https://archi.ru/projects/russia/20342/obyekty-kulturnogo-naslediya-serebryanyi-fontan
+
+Квартал «Серебряного фонтана». Проект и фасады
+https://www.metropolis-group.ru/projects/mnogofunktsionalnye-kompleksy/serebryanyy-fontan/
+https://cre.ru/news/99179
+https://www.etalongroup.ru/msk/news/gruppa-etalon-zavershaet-fasadnye-raboty-v-obshchestvenno-delovom-tsentre-v-zhilom-komplekse-serebrya/
+
+Ссылки на внешние страницы открываются отдельно. В игре нет фотографий Google Street View.
+
+Трамвай «Витязь-М», длина и внешний вид
+https://pk-ts.org/produkciya/vityaz-m/
+Улица Павла Корчагина, 17, этажность и год постройки
+https://prawdom.ru/dom.php?hm=pavlakorchagina77_17
+Музей «Царь-макет», расположение входа
+https://tsar-maket.ru/kak-nas-najti
+https://tsar-maket.ru/faq
+
+Адреса и виды с улицы, дополнительные источники
+
+Общежития на Галушкина, карта жилых домов, отделение связи
+https://academygps.ru/about/campus/obshchezhitie/obshchezhitie/
+https://vgik.info/sveden/grants/%D0%9F%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82.pdf
+https://dompassport.ru/ulica/moskva/borisa-galushkina/
+https://dompassport.ru/ulica/moskva/novoalekseevskaya/
+https://dompassport.ru/ulica/moskva/kosmonavtov/
+https://dompassport.ru/ulica/moskva/yaroslavskaya/
+https://dompassport.ru/ulica/moskva/konstantinova/
+https://dompassport.ru/ulica/moskva/mira/
+https://openaddress.ru/pochta/129626
+
+Гостиницы и ориентиры
+https://yaroslavhotel.com/company/
+https://1arthotel.ru/gallery/
+https://ucare.timepad.ru/55e970f7-86ae-45d2-aa71-4e758a0f88a1/
+https://alekshotel.com/contacts/
+https://www.hotel-marton.ru/catalog/moskva/
+https://www.putevka.com/moskva/moskva/marton-vdnkh/contacts
+https://shelterz.ru/search/russia/moscow/shelterz-hotel/shelterhotels_vdnkh
+https://old.dehotel.ru/contacts/
+https://www.pogostite.ru/katalog-gostinits/moskva/globus-okolo-vvc-rjadom-s-metro-vdnh
+https://fortexgroup.ru/bc/globus/
+
+Адреса магазинов, кафе и клубов
+https://www.layton.ru/rent/yaroslavskaya-21a-4545/
+https://www.timeout.ru/msk/place/kompyyuterniy_klub_1shot/map
+https://ilang-i-latte.clients.site/
+https://restaurantcafe.ru/restoran/chayhana-vkus-vostoka/
+https://restaurantguru.ru/andPizza-Moscow
+https://buhanka.ru/addresses/
+https://rting.ru/moskva/co/katyusha/3717024
+https://etalongroup.ru/msk/news/sostoyalos-ofitsialnoe-otkrytie-flagmanskogo-magazina-gzhel-i-klenovoy-allei-v-moskovskom-kvartale-s/
+Справочники и фотографии для сверки отдельных фасадов и вывесок
+https://dehotel.ru/contacts/
+https://www.pogostite.ru/katalog-gostinits/moskva/dizajn-otel-m-vdnh-vozle-vvc
+https://www.komandirovka.ru/hotels/moscow/dhhotel/
+https://totadres.ru/moskva/address/647/mira_prospekt/114b_stroenie_2
+https://orgzz.ru/msk/co/chitay-gorod/5319047
+https://restaurantguru.ru/The-Bull-Moscow-8
+https://tapki.com/ru/branch/2680555218
+https://mos-razvitie.ru/delovaya
+https://um.mos.ru/places/ulitsa-borisa-galushkina/
+https://www.cian.ru/rent/commercial/322276534/
+https://openaddress.ru/pochta/129626
+https://bl-g.ru/contacts/
+https://www.mos.ru/upload/documents/files/9594/Novoalekseevskayayld16str10.pdf
+https://www.mos.ru/upload/documents/files/9827/AktGIKENovoalekseevskaya16MERIvar3kormai2021.pdf
+
+Дополнительные снимки для альбома «Москва на плёнке»
+Gennady Grachev (2015). Moscow, Borisa Galushkina Street (16780749241).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Borisa_Galushkina_Street_%2816780749241%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Gennady Grachev (2015). Moscow, Pavla Korchagina Street 17 and Kosmonavtov Street 28 (21059936168).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Pavla_Korchagina_Street_17_and_Kosmonavtov_Street_28_%2821059936168%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Gennady Grachev (2016). Moscow, Yaroslavskaya Street approaching Kibalchicha Street (30593253214).jpg
+https://commons.wikimedia.org/wiki/File:Moscow%2C_Yaroslavskaya_Street_approaching_Kibalchicha_Street_%2830593253214%29.jpg
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+AndyVolykhov (2018). Москва, Новоалексеевская улица, 16, строение 12.jpg
+https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C_%D0%9D%D0%BE%D0%B2%D0%BE%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C_16%2C_%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D0%B5_12.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+AndyVolykhov (2018). Москва, Новоалексеевская улица, 16, ограда.jpg
+https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C_%D0%9D%D0%BE%D0%B2%D0%BE%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C_16%2C_%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D0%B0.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+Александр Сигачёв (2024). Moscow - Novoalekseevskaya 16 s10 - 2024-03-30 - p1.jpg
+https://commons.wikimedia.org/wiki/File:Moscow_-_Novoalekseevskaya_16_s10_-_2024-03-30_-_p1.jpg
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+
+Александр Сигачёв (2020). Alekseevskaya pumping station chimney.jpg
+https://commons.wikimedia.org/wiki/File:Alekseevskaya_pumping_station_chimney.jpg
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+
+Stalker2024 (2024). EtalonGroupOfficeMoscow.jpg
+https://commons.wikimedia.org/wiki/File:EtalonGroupOfficeMoscow.jpg
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+
+Александр Сигачёв (2020). Alekseevskaya pumping station vestibule.jpg
+https://commons.wikimedia.org/wiki/File:Alekseevskaya_pumping_station_vestibule.jpg
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+
+AndyVolykhov (2018). Москва, Новоалексеевская улица, 16, строение 13.jpg
+https://commons.wikimedia.org/wiki/File:%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C_%D0%9D%D0%BE%D0%B2%D0%BE%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C_16%2C_%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D0%B5_13.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
