@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101e20">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Вчера ты клеил обои, сегодня пришёл на свидание в шубе. Листай 26 кадров обновления. Посмотри, что из этого вышло.">
+<link rel="canonical" href="https://rodefkind-droid.github.io/five-more-evenings/key/style/">
+<meta property="og:url" content="https://rodefkind-droid.github.io/five-more-evenings/key/style/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Ещё пять минут. В люди">
+<meta property="og:description" content="Вчера ты клеил обои, сегодня пришёл на свидание в шубе. Листай 26 кадров обновления. Посмотри, что из этого вышло.">
+<meta property="og:image" content="https://rodefkind-droid.github.io/five-more-evenings/key/style/074b8b7a37cc9cdbf2.png">
+<meta property="og:image:width" content="1360">
+<meta property="og:image:height" content="860">
+<meta property="og:image:alt" content="Панорама двора с цветными значками занятий">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="5b49cf42433482a225.png" type="image/png">
+<title>Ещё пять минут. В люди</title>
+<style>
+@font-face{font-family:manrope;font-weight:200 900;src:url(8f0d4877beac82c6ff.woff2) format("woff2");font-display:swap;unicode-range:U+0-3FF,U+2000-22FF}
+@font-face{font-family:manrope;font-weight:200 900;src:url(b287fa8950a9aea144.woff2) format("woff2");font-display:swap;unicode-range:U+400-52F,U+2116}
+@font-face{font-family:literata;font-weight:200 900;src:url(f8a0ac30b626e0bb48.woff2) format("woff2");font-display:swap;unicode-range:U+0-3FF,U+2000-22FF}
+@font-face{font-family:literata;font-weight:200 900;src:url(3d92ea8d1c8745e68f.woff2) format("woff2");font-display:swap;unicode-range:U+400-52F,U+2116}
+
+*{box-sizing:border-box}
+:root{--paper:#f4e7cc;--weak:#b9cabe;--gold:#ffcc78;--ink:#161a16;--edge:#46524b;--accent:#8ee2ca;background:#101e20;color:var(--paper);font:500 17px/1.57 manrope,system-ui,sans-serif}
+html{min-height:100%}
+body{margin:0;background:radial-gradient(ellipse at 16% 30%,#28463f80,transparent 53%),linear-gradient(120deg,#142827,#0d161a 80%);min-height:100vh;min-height:100svh}
+button,a{touch-action:manipulation;font:inherit;color:inherit;cursor:pointer}
+button{padding:0;border:none;background:none}
+a{text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+button:disabled{opacity:.39;cursor:default}
+.frame{margin:auto;max-width:1700px;width:93vw;padding:0 0 max(20px,env(safe-area-inset-bottom));min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+header,footer,.brand,.steps,.arrows{display:flex;align-items:center;gap:16px}
+header,footer{justify-content:space-between}
+header{padding:max(18px,env(safe-area-inset-top)) 0 18px;border-bottom:1px solid var(--edge)}
+.brand{font:820 clamp(19px,2.1vw,32px)/1.1 literata,Georgia,serif;color:var(--gold);gap:10px;letter-spacing:-.02em}
+.brand img{width:50px;height:50px;filter:drop-shadow(0 3px 6px #0005)}
+.play{display:inline-flex;align-items:center;gap:18px;font-weight:800;color:#462912;background:#f4c477;border-radius:8px;box-shadow:inset 0 0 0 1px #ffe3a5,0 3px 0 #754a24;padding:8px 21px;min-height:44px;text-align:center}
+.play svg{width:13px;height:15px}
+main{flex:1;display:flex;flex-direction:column;justify-content:center}
+.slide{display:grid;grid-template-columns:minmax(0,1.94fr) minmax(320px,1fr);align-items:center;column-gap:clamp(20px,4.4vw,84px);padding:clamp(23px,4vw,65px) 0}
+body:not(.ready) .slide+.slide{border-top:1px solid var(--edge)}
+.slide[hidden]{display:none}
+figure{min-width:0;margin:0}
+.see{position:relative;border-radius:13px;display:flex;align-items:center;justify-content:center;background:#0a1315;cursor:zoom-in;overflow:hidden;box-shadow:0 12px 38px #02090970,0 0 0 1px #8c7653;width:100%;aspect-ratio:1.58}
+picture,.see img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-select:none}
+.zone{position:absolute;inset:0}
+.zoom, #large button {position:absolute;right:12px;bottom:12px;width:44px;height:44px;background:#0b1f20eb;border:1px solid #d7b47482;border-radius:50%;display:grid;place-items:center;color:#ffdb98}
+.zoom::after,.zoom::before{content:"";position:absolute}
+.zoom::before{width:14px;height:14px;border:2px solid currentColor;border-radius:50%;transform:translate(-2px,-2px)}
+.zoom::after{height:9px;width:2px;background:currentColor;transform:translate(7px,7px) rotate(-45deg)}
+h1,h2,p{margin:0}
+.text{font-size:clamp(16px,1.26vw,21px);max-width:39em}
+.text h2{font:800 clamp(29px,3.2vw,56px)/1.14 literata,Georgia,serif;letter-spacing:-.035em;color:var(--paper);text-wrap:balance;margin:.4em 0 .55em}
+.stamp{font:800 clamp(12px,1vw,16px)/1.36 manrope,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--gold);display:flex;align-items:center;gap:14px}
+.stamp:before{content:"";display:inline-block;background:var(--gold);width:32px;height:2px}
+.hint{font-size:.89em;color:var(--weak);padding-top:1.08em;margin-top:1.14em;border-top:1px solid var(--edge)}
+footer{padding:15px 0 5px;border-top:1px solid var(--edge);font-size:16px;font-weight:700}
+.steps strong{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--gold);width:80px;text-align:center}
+.arrows button,#indexButton{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;border:1px solid #64756a;padding:8px 18px;border-radius:9px;font-size:16px}
+button svg{width:18px;height:18px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#next{background:#20483d;color:#faf1da;border-color:#78b09d}
+.track{height:4px;flex:1;background:#293f3d;overflow:hidden;border-radius:6px}
+#filled{height:100%;background:var(--gold);transform-origin:left}
+body:not(.ready) footer,body:not(.ready) .zoom {display:none}
+dialog{background:#112421;color:var(--paper);padding:24px;border:1px solid #b3986b;border-radius:14px;max-width:min(490px,93vw);max-height:90vh;max-height:90dvh}
+dialog::backdrop{background:#03080bec}
+#list h2{font:780 25px literata,Georgia,serif;display:flex;align-items:center;justify-content:space-between;gap:28px;margin-bottom:12px}
+#list button{width:44px;height:44px;display:grid;place-items:center}
+#list a{display:flex;gap:14px;align-items:center;font-weight:800;font-variant-numeric:tabular-nums;border-top:1px solid #53645c;color:var(--gold);padding:11px;min-height:44px}
+#list a span{color:var(--paper)}
+#list a[aria-current]{background:#264e43}
+#large{padding:0;border:none;border-radius:0;max-width:100vw;max-height:100vh;width:100vw;height:100dvh;background:#040b0d}
+#large[open]{display:flex;align-items:center;justify-content:center;cursor:zoom-out}
+#large img{max-height:100%;max-width:100%;object-fit:contain}
+#large button{top:max(14px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));bottom:auto}
+#large button svg{width:22px;height:22px}
+.hiddenTitle{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+@media(hover:hover){.arrows button:enabled:hover,#indexButton:hover,#list a:hover,#next:enabled:hover{background:#305348}.play:hover{background:#ffda99}.see:hover .zoom{border-color:var(--gold);color:white}}
+@media(prefers-reduced-motion:no-preference){.ready .slide:not([hidden]){animation:copy .21s ease-out}#filled{transition:transform .22s ease-out} @keyframes copy{from{opacity:.42;transform:translateX(5px)}}}
+@media(max-width:960px){.slide{grid-template-columns:minmax(0,1.3fr) minmax(272px,1fr);gap:25px}.text h2{font-size:clamp(26px,3.3vw,32px)}.hint{font-size:15px}}
+@media(max-width:700px) and (orientation:portrait){
+ .frame{width:92vw}
+ .brand img{width:32px;height:32px}.brand{font-size:18px;gap:7px}
+ header{padding-top:max(11px,env(safe-area-inset-top));padding-bottom:12px}
+ .play{font-size:14px;min-height:44px;padding:5px 12px;gap:8px}
+ .slide{display:flex;flex-direction:column;gap:18px;align-items:stretch;padding:16px 0}
+ .see{aspect-ratio:auto;height:clamp(260px,43svh,535px);border-radius:9px;background:#081211}
+ .stamp{font-size:11px;letter-spacing:.1em}
+ .text h2{font-size:clamp(25px,6.8vw,36px);margin:.25em 0 .4em}
+ .text{font-size:16px;line-height:1.45}
+ .hint{font-size:14px;padding-top:9px;margin-top:10px}
+ .arrows button,#indexButton{min-width:48px;padding:0 12px;height:47px}
+ .arrows button span{display:none}
+ #indexButton{font-size:14px;gap:7px}
+ .track{display:none}
+ .arrows,.steps,footer{gap:8px}
+ footer{position:sticky;bottom:0;background:#101d20fa;z-index:2;padding:11px 0 max(10px,env(safe-area-inset-bottom))}
+ .frame{padding-bottom:0}
+}
+@media(max-width:390px){.brand{font-size:16px}.brand img{width:28px;height:28px}.play{padding:4px 10px;font-size:13px}.arrows button,#indexButton{min-width:44px;min-height:44px}.steps strong{width:70px;font-size:14px}}
+@media(max-width:360px){#indexButton span{display:none}}
+@media(max-width:700px) and (max-height:755px) and (orientation:portrait){
+ header{padding:max(5px,env(safe-area-inset-top)) 0 7px}
+ footer{padding:5px 0 max(6px,env(safe-area-inset-bottom))}
+ .slide{display:grid;grid-template-columns:min(32vw,17svh) minmax(0,1fr);column-gap:20px;row-gap:12px;padding:10px 0;align-items:center}
+ .see{height:auto;aspect-ratio:390/844;overflow:visible}
+ .see img{border-radius:9px}
+ .zoom{right:-9px;bottom:-2px;width:36px;height:36px}
+ .text{display:contents;line-height:1.39;font-size:clamp(14px,4.35vw,16px)}
+ .text>p{grid-column:1/-1}
+ .text h2{font-size:clamp(21px,6.3vw,30px);margin:.45em 0 0;overflow-wrap:anywhere}
+ .stamp{display:block;font-size:11px;line-height:1.42;letter-spacing:.06em}
+ .stamp:before{display:block;margin:0 0 .8em}
+ .hint{font-size:clamp(13px,4vw,15px);margin-top:0;padding-top:8px}
+}
+@media(min-height:541px) and (orientation:landscape){
+ .frame{max-width:min(1700px,max(855px,calc(254svh - 550px)))}
+ .slide{padding-block:clamp(16px,2.7svh,30px)}
+ .see{max-height:calc(100svh - 232px);max-width:max(360px,calc(158svh - 366px));margin-inline:auto}
+}
+@media(min-height:541px) and (max-height:690px) and (orientation:landscape){
+ header{padding:12px 0}.brand img{width:36px;height:36px}
+ .text h2{font-size:clamp(26px,4.9svh,34px);margin-top:.2em;margin-bottom:.36em}
+ .text{font-size:16px;line-height:1.45}.hint{padding-top:9px;margin-top:12px}
+ .see{max-height:calc(100svh - 205px);max-width:calc(158svh - 324px)}
+}
+@media(max-height:540px) and (orientation:landscape){
+ .frame{width:min(94vw,calc(100vw - 2 * max(env(safe-area-inset-left),env(safe-area-inset-right))));padding-bottom:max(env(safe-area-inset-bottom),5px)}header{padding:4px 0}.brand img{width:31px;height:31px}.play{min-height:44px;padding:4px 10px;font-size:14px}
+ .slide{grid-template-columns:minmax(0,1.25fr) minmax(244px,1fr);gap:16px;padding:8px 0}
+ .see{margin-inline:auto;max-height:calc(100svh - 131px - env(safe-area-inset-bottom));max-width:calc(158svh - 207px)}
+ .ready .text{max-height:calc(100svh - 131px - env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain;padding-right:5px;scrollbar-width:thin;scrollbar-color:#739489 transparent}
+ .ready .text:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+ .zoom{height:34px;width:34px;bottom:6px;right:6px}
+ .text h2{font-size:22px;margin:.25em 0 .35em}.text{font-size:14px;line-height:1.4}.hint{font-size:13px;padding-top:6px;margin-top:8px}
+ .stamp{font-size:11px}.arrows button,#indexButton{padding:6px 14px;min-height:44px}footer{padding:4px 0}
+}
+</style>
+<body>
+<div class="frame">
+<header><h1 class="brand"><img alt="" src="5b49cf42433482a225.png">Ещё пять минут</h1><a class="play" href="https://rodefkind-droid.github.io/five-more-evenings/hall.html">Играть<svg viewBox="0 0 14 16" aria-hidden="true"><path d="m1 1 12 7-12 7Z" fill="currentColor"/></svg></a></header>
+<main id="scenes" aria-label="В люди. Кадры обновления"><article class="slide" id="s1" aria-label="Снимок 1 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Панорама двора с цветными значками занятий"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="65724fe79a48096960.webp"><img src="5ee46082e15c841a7a.webp" alt="Панорама двора с цветными значками занятий" fetchpriority="high" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Навыки</p><h2>Кем ты стал, пока шёл за хлебом</h2></div><p>Вчера ты клеил обои. Сегодня возишь людей по Москве. Открой «Навыки» и выбери занятие прямо на панораме двора.</p><p class="hint">16 направлений сходятся у значка «На стыке». За каждым своя история.</p></div></article>
+<article class="slide" id="s2" aria-label="Снимок 2 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Большая схема с узлами навыков и достижений"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="cd60d0fbeef6e4f8e5.webp"><img src="cabcd55ab7bb405c51.webp" alt="Большая схема с узлами навыков и достижений" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Всё древо</p><h2>Мам, я в ветках</h2></div><p>В общей схеме 137 навыков и 640 достижений. Найди свой участок, потяни карту и приблизь любой значок.</p><p class="hint">Плюс и минус меняют масштаб. Если потерялся, выбери направление сверху.</p></div></article>
+<article class="slide" id="s3" aria-label="Снимок 3 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Книга развития с опытом и текущим уровнем"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="808c9574b3fc50bfe2.webp"><img src="af3fd3d0eb22b5f030.webp" alt="Книга развития с опытом и текущим уровнем" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Уровень</p><h2>Покажи зачётку</h2></div><p>Нажми на свой уровень. Здесь видно, сколько осталось до следующего и откуда берутся очки для каждого занятия.</p><p class="hint">Опыт героя и практика в конкретной ветке считаются отдельно.</p></div></article>
+<article class="slide" id="s4" aria-label="Снимок 4 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Поиск по названию, описанию и статусу"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="b7889ca3a8129df560.webp"><img src="a6726e36fff67f2c99.webp" alt="Поиск по названию, описанию и статусу" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Поиск</p><h2>Как там эта хрень называлась?</h2></div><p>Пара слов из названия, и рядом окажутся нужный навык, подходящий значок и условия. Нашёл интересное? Прикрепи как цель.</p><p class="hint">В выдаче сразу видно, что уже твоё и что пока закрыто.</p></div></article>
+<article class="slide" id="s5" aria-label="Снимок 5 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Награда за прогулку и переход на улицу"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="ff30eb96341afafeea.webp"><img src="d686d8765e8ac81d0d.webp" alt="Награда за прогулку и переход на улицу" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Достижения</p><h2>Первое дело на 180 метров</h2></div><p>Просто пройдись по району. За «Вышел на минуту» дадут 18 ₽ и единицу мастерства. Дальше будут цели посерьёзнее.</p><p class="hint">Появилось 192 новых значка. За самый дорогой дают 600 ₽ и 5 мастерства.</p></div></article>
+<article class="slide" id="s6" aria-label="Снимок 6 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Значок за двадцать закрашенных стен"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="b87e759336005bfa3e.webp"><img src="5d0966511348da5369.webp" alt="Значок за двадцать закрашенных стен" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Дворы</p><h2>В краске даже жопа</h2></div><p>Раскрась 20 домов и загляни в ветку «Дворы». В награду за весь маршрут полагается ещё и доступ к особому принту.</p><p class="hint">Из карточки значка можно сразу перейти к стенам. За первый рисунок район тебя не отпустит.</p></div></article>
+<article class="slide" id="s7" aria-label="Снимок 7 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Навык, который сохраняет ход при первой ошибке"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="01bce11eda864327b5.webp"><img src="143b2050ca252c7842.webp" alt="Навык, который сохраняет ход при первой ошибке" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Работа</p><h2>Первая ошибка за счёт заведения</h2></div><p>С навыком «Я на пять минут» первый провал на основной работе за вечер сохраняет ход. Есть время исправиться или свалить домой.</p><p class="hint">Через рабочую ветку теперь можно добраться до монтажа и радио.</p></div></article>
+<article class="slide" id="s8" aria-label="Снимок 8 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Связь между работой, значком и прибавкой к ставке"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="0bb3570ac0bae1b3b8.webp"><img src="c32b74ef3dae94c0ff.webp" alt="Связь между работой, значком и прибавкой к ставке" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Четыре профессии</p><h2>Обязанности всего отдела</h2></div><p>Поработай на складе, в ремонте, на монтаже и в эфире. Получи значок «И швец, и стример» и изучи «Человек-отдел».</p><p class="hint">Прибавка к ставке на всех четырёх основных работах составит 15%.</p></div></article>
+<article class="slide" id="s9" aria-label="Снимок 9 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Условия достижения за работу и тренировки"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="efed57d4eab548f200.webp"><img src="a98512a85ab272d6c1.webp" alt="Условия достижения за работу и тренировки" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Работа и спорт</p><h2>До обеда качаю коробки</h2></div><p>Десять смен на складе и десять подходов в зале дают один общий значок. Он пригодится, чтобы изучить «Спину грузчика».</p><p class="hint">После этого каждая группа мышц получает на четверть больше опыта за тренировку.</p></div></article>
+<article class="slide" id="s10" aria-label="Снимок 10 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Переход от бонуса к оплате поездки к нужному достижению"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="25d53a1fb2c21b2f95.webp"><img src="6f0ed39e05ca4514ad.webp" alt="Переход от бонуса к оплате поездки к нужному достижению" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">За рулём</p><h2>Сдачи не надо</h2></div><p>Найди в ветке «За рулём» навык с золотой машинкой. Он добавляет 20% к оплате пассажирских и курьерских заказов.</p><p class="hint">Нажми на недостающий значок. Увидишь, что осталось сделать.</p></div></article>
+<article class="slide" id="s11" aria-label="Снимок 11 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Скидка на ремонт и значок мастера"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="b2ac2b9e15b1f09723.webp"><img src="a6dfaae80f4f4060db.webp" alt="Скидка на ремонт и значок мастера" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Дом</p><h2>Только за обоями зашёл</h2></div><p>Открой «Свой прораб». Полы, стены, окна, батареи и освещение обойдутся ещё на 20% дешевле. Считай, хватило и на люстру.</p><p class="hint">Предыдущие навыки и заработанные значки остаются с тобой.</p></div></article>
+<article class="slide" id="s12" aria-label="Снимок 12 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Новая категория магазина с одеждой и аксессуарами"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="ba4b2673bd9ee8c693.webp"><img src="64c2e8848b14175b0a.webp" alt="Новая категория магазина с одеждой и аксессуарами" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Барахолка</p><h2>У вас это есть в барбино?</h2></div><p>В «Одежде» 291 позиция. От футболок и кед до пирсинга, шуб и татуировок. Мерить можно даже с тремя рублями в кармане.</p><p class="hint">Лицо и фигура остались в редакторе героя. Старые образы переехали в шкаф бесплатно.</p></div></article>
+<article class="slide" id="s13" aria-label="Снимок 13 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Розовое худи с кошачьим принтом и общей ценой покупки"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="c407b9a6bf1dbd0f9c.webp"><img src="cfde68ae838c268fc7.webp" alt="Розовое худи с кошачьим принтом и общей ценой покупки" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Примерочная</p><h2>Кот с ипотекой</h2></div><p>Выбери ткань, отделку и рисунок. Худи и новый принт можно взять одной покупкой. Итоговую цену видно ещё до оплаты.</p><p class="hint">Знакомый рисунок на второй футболке оплачивать заново не придётся.</p></div></article>
+<article class="slide" id="s14" aria-label="Снимок 14 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Пуховик в списке целей над предложениями работы"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="3c261f3f2486c2599b.webp"><img src="e361bdf2bbc300c443.webp" alt="Пуховик в списке целей над предложениями работы" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Цель покупки</p><h2>Коплю на пакет</h2></div><p>Присмотрел пуховик за 6 750 ₽? Нажми «Буду копить». Открой работу и посмотри, хватит ли ещё одной смены.</p><p class="hint">Деньги остаются в кошельке. С полки цель можно снять в любой момент.</p></div></article>
+<article class="slide" id="s15" aria-label="Снимок 15 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Примерка зелёного пуховика с настройкой кроя"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="32bfd1ca9aae5965f7.webp"><img src="927b80f4f3dedb397c.webp" alt="Примерка зелёного пуховика с настройкой кроя" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Посадка</p><h2>Пакет с пакетами</h2></div><p>Выбери оттенок ткани и подгони длину прямо на герое. Купленные вещи помнят, как ты их настроил.</p><p class="hint">Если длинный крой закрывает часть наряда, вещи под ним остаются в шкафу.</p></div></article>
+<article class="slide" id="s16" aria-label="Снимок 16 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Платье и украшения на героине перед зеркалом"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="935f4baf260e75865f.webp"><img src="9336f57aadda9f4d1f.webp" alt="Платье и украшения на героине перед зеркалом" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">На выход</p><h2>Выбраться в театр, блин</h2></div><p>Кеды с плиссированной юбкой, платье с серьгами или шуба с широкополой шляпой. Меняй детали, пока не захочется показаться на людях.</p><p class="hint">Зеркало поворачивается. Приблизь нужную часть наряда.</p></div></article>
+<article class="slide" id="s17" aria-label="Снимок 17 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Лис в олимпийке, наушниках и очках"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="6aacfc12593e23c3ba.webp"><img src="7ad34eb22bd8ab690b.webp" alt="Лис в олимпийке, наушниках и очках" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Мастерская</p><h2>Лис с района</h2></div><p>Уши, рога и хвосты остаются при хозяине. Загляни в примерочную со своим героем и проверь, как на нём сидит олимпийка.</p><p class="hint">Посадка зависит от тела. У героя без отдельных ног есть свои ограничения по обуви.</p></div></article>
+<article class="slide" id="s18" aria-label="Снимок 18 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Крупный вид кисти и эскиз татуировки"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="a77cefa6828b4ca947.webp"><img src="3cc85cbd3df53a4aba.webp" alt="Крупный вид кисти и эскиз татуировки" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Татуировка</p><h2>Чьи это руки?</h2></div><p>Выбери кисть, набери текст и подбери чернила. На бумаге виден эскиз, в зеркале видна татуировка на руке.</p><p class="hint">На другой руке можно написать ответ.</p></div></article>
+<article class="slide" id="s19" aria-label="Снимок 19 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Ветка стиля с доступом к своим надписям"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="453a0ff7e2c3abd815.webp"><img src="454de358627098e94e.webp" alt="Ветка стиля с доступом к своим надписям" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Стиль</p><h2>Пишу что хочу</h2></div><p>Изучи «Пишу что хочу», и у каждого из 24 принтов можно будет поменять верхнюю строчку. Чужую шутку всегда можно сделать своей.</p><p class="hint">Готовый вариант сохраняется вместе с нарядом.</p></div></article>
+<article class="slide" id="s20" aria-label="Снимок 20 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Отросшие за несколько вечеров волосы и борода"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="81b596c2d7cfba434e.webp"><img src="f6417d137bedd5e854.webp" alt="Отросшие за несколько вечеров волосы и борода" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">У Палыча</p><h2>Вроде вчера брился</h2></div><p>После сна у мужских персонажей отрастают волосы и щетина. Однажды взглянешь в зеркало, а там уже батя.</p><p class="hint">Бриться дома можно бесплатно. Изменения идут по вечерам в игре.</p></div></article>
+<article class="slide" id="s21" aria-label="Снимок 21 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Выбор формы растительности на лице до оплаты"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="657312fdbadcdbebda.webp"><img src="f22ab0567d1acf7ae7.webp" alt="Выбор формы растительности на лице до оплаты" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Стрижка</p><h2>Палыч, оставь усы</h2></div><p>Примерь форму бороды. Понравилась длина? Купи триммер и включи подравнивание на дому.</p><p class="hint">Есть навык, с которым Палыч скинет половину цены за стрижку и за сам триммер.</p></div></article>
+<article class="slide" id="s22" aria-label="Снимок 22 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Наряд для разных случаев на подписанных вешалках"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="fe534b296aab21ed7a.webp"><img src="e78a9d382866b5ee2c.webp" alt="Наряд для разных случаев на подписанных вешалках" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Гардероб</p><h2>Три вешалки на всю жизнь</h2></div><p>Собери набор, нажми «Запомнить» и дай ему имя. Если захочешь заменить комплект, одежда и украшения останутся у тебя.</p><p class="hint">«Чемоданное настроение» добавляет ещё три места. Всего можно хранить шесть образов.</p></div></article>
+<article class="slide" id="s23" aria-label="Снимок 23 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Быстрый выбор сохранённого образа в приглашении"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="50aebed0cf0bbdb972.webp"><img src="c95c107d55af4de059.webp" alt="Быстрый выбор сохранённого образа в приглашении" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Свидание</p><h2>На встречу в спецовке</h2></div><p>Перед выходом загляни в «В чём пойти». Можно надеть сохранённый комплект прямо при выборе места встречи.</p><p class="hint">Переодевание ход не тратит. В спецовке, кстати, тоже можно.</p></div></article>
+<article class="slide" id="s24" aria-label="Снимок 24 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Реплика о кофейном рисунке в начале свидания"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="12cfce3f5c40064b41.webp"><img src="6bb9f46a8b567c51d3.webp" alt="Реплика о кофейном рисунке в начале свидания" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Между вами</p><h2>Кофе на тебе уже есть</h2></div><p>Теперь собеседница может заметить принт и вспомнить его на следующей встрече. Имеет значение, что ей нравится и куда вы пошли.</p><p class="hint">Первые слова о наряде остаются в журнале встреч. Цена тряпок впечатления не покупает.</p></div></article>
+<article class="slide" id="s25" aria-label="Снимок 25 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Надбавки за одежду и рабочие навыки"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="a3c52c1772773edfe6.webp"><img src="bf1eb5d2fe9beea641.webp" alt="Надбавки за одежду и рабочие навыки" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Дресс-код</p><h2>Зарплата за красивые штаны</h2></div><p>Изучи «Лицо марки» и надень вещь, которую заслужил делами. Получишь ещё 12% к ставке на основной работе.</p><p class="hint">Вещь должна быть видна. Футболку под шубой начальник не разглядит.</p></div></article>
+<article class="slide" id="s26" aria-label="Снимок 26 из 26">
+ <figure><button class="see" aria-label="Увеличить снимок. Условия покупки редкого кителя за все дела района"><picture><source media="(max-width:700px) and (orientation:portrait)" srcset="4f76138e5141d35272.webp"><img src="2ee2eb8e58443e5d65.webp" alt="Условия покупки редкого кителя за все дела района" loading="lazy" decoding="async" draggable="false"></picture><span class="zoom" aria-hidden="true"></span></button></figure>
+ <div class="text"><div class="lead"><p class="stamp">Легенда района</p><h2>Майор моды</h2></div><p>Китель за 1 450 000 ₽. Можно накопить всю сумму, прийти в магазин и получить от ворот поворот. Где твои 91 дело района?</p><p class="hint">Прямо из примерочной открывается список дел. Ну что, ещё пять минут?</p></div></article></main>
+<footer>
+<button id="indexButton" aria-label="Все кадры" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 4h14M3 10h14M3 16h14"/></svg><span>Все кадры</span></button>
+<div class="track" aria-hidden="true"><div id="filled"></div></div>
+<div class="steps"><span class="hiddenTitle" id="announcement" aria-atomic="true" aria-live="polite"></span><strong id="numbering">1 из 26</strong><div class="arrows">
+<button id="prev" aria-label="Предыдущий кадр"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9 4l-6 6 6 6m-6-6h14"/></svg><span>Назад</span></button>
+<button id="next" aria-label="Следующий кадр"><span>Дальше</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M11 4l6 6-6 6m6-6H3"/></svg></button></div></div></footer>
+</div>
+<dialog id="list" aria-labelledby="chapters"><h2 id="chapters">Все кадры<button aria-label="Закрыть оглавление" data-close><svg viewBox="0 0 20 20"><path d="M4 4l12 12M4 16L16 4"/></svg></button></h2><nav><a href="#s1" aria-label="1. Навыки">01 <span>Навыки</span></a><a href="#s2" aria-label="2. Всё древо">02 <span>Всё древо</span></a><a href="#s3" aria-label="3. Уровень">03 <span>Уровень</span></a><a href="#s4" aria-label="4. Поиск">04 <span>Поиск</span></a><a href="#s5" aria-label="5. Достижения">05 <span>Достижения</span></a><a href="#s6" aria-label="6. Дворы">06 <span>Дворы</span></a><a href="#s7" aria-label="7. Работа">07 <span>Работа</span></a><a href="#s8" aria-label="8. Четыре профессии">08 <span>Четыре профессии</span></a><a href="#s9" aria-label="9. Работа и спорт">09 <span>Работа и спорт</span></a><a href="#s10" aria-label="10. За рулём">10 <span>За рулём</span></a><a href="#s11" aria-label="11. Дом">11 <span>Дом</span></a><a href="#s12" aria-label="12. Барахолка">12 <span>Барахолка</span></a><a href="#s13" aria-label="13. Примерочная">13 <span>Примерочная</span></a><a href="#s14" aria-label="14. Цель покупки">14 <span>Цель покупки</span></a><a href="#s15" aria-label="15. Посадка">15 <span>Посадка</span></a><a href="#s16" aria-label="16. На выход">16 <span>На выход</span></a><a href="#s17" aria-label="17. Мастерская">17 <span>Мастерская</span></a><a href="#s18" aria-label="18. Татуировка">18 <span>Татуировка</span></a><a href="#s19" aria-label="19. Стиль">19 <span>Стиль</span></a><a href="#s20" aria-label="20. У Палыча">20 <span>У Палыча</span></a><a href="#s21" aria-label="21. Стрижка">21 <span>Стрижка</span></a><a href="#s22" aria-label="22. Гардероб">22 <span>Гардероб</span></a><a href="#s23" aria-label="23. Свидание">23 <span>Свидание</span></a><a href="#s24" aria-label="24. Между вами">24 <span>Между вами</span></a><a href="#s25" aria-label="25. Дресс-код">25 <span>Дресс-код</span></a><a href="#s26" aria-label="26. Легенда района">26 <span>Легенда района</span></a></nav></dialog>
+<dialog id="large" aria-label="Снимок целиком"><img alt=""><button aria-label="Закрыть снимок" data-close><svg viewBox="0 0 20 20"><path d="M4 4l12 12M4 16L16 4"/></svg></button></dialog>
+<script>
+(()=>{
+const $=s=>document.querySelector(s), slides=[...document.querySelectorAll(".slide")],links=[...document.querySelectorAll("#list a")],n=slides.length;
+const list=$("#list"),zoom=$("#large"),img=$("#large img"),scene=$("#scenes"),now=$("#numbering");
+const fromAddress=()=>slides.findIndex(s=>"#"+s.id===location.hash);
+let page=fromAddress();
+addEventListener("hashchange",()=>{
+ const pos=fromAddress();
+ if(pos<0&&location.hash)return;
+ if(list.open)list.close();
+ if(zoom.open)zoom.close();
+ show(Math.max(0,pos));
+});
+const current=()=>slides[page].querySelector("img");
+if(!Number.isInteger(page)||page<0||page>=n)page=0;
+function show(i){
+ const focused=document.activeElement,focusScene=focused?.classList?.contains("see");
+ page=Math.max(0,Math.min(n-1,i));
+ slides.forEach((s,j)=>{s.hidden=j!==page; if(page===j)links[j].setAttribute("aria-current","page");else links[j].removeAttribute("aria-current")});
+ $("#prev").disabled=page===0;
+ $("#next").disabled=page===n-1;
+ now.textContent=(page+1)+" из "+n;
+ $("#announcement").textContent="Кадр "+now.textContent+". "+slides[page].querySelector("h2").textContent;
+ if(!zoom.open&&focusScene)slides[page].querySelector(".see").focus({preventScroll:true});
+ if(!zoom.open&&focused===document.querySelector("#prev")&&focused.disabled)$("#next").focus({preventScroll:true});
+ if(!zoom.open&&focused===document.querySelector("#next")&&focused.disabled)$("#prev").focus({preventScroll:true});
+ $("#filled").style.transform="scaleX("+((page+1)/n)+")";
+ if(zoom.open)large();else window.scrollTo(0,0);
+ const copy=slides[page].querySelector(".text");copy.scrollTop=0;copy.tabIndex=copy.scrollHeight>copy.clientHeight+1?0:-1;
+ current().loading='eager';
+ const next=slides[page+1]?.querySelector('img');
+ if(next)next.loading='eager';
+ try{history.replaceState(null,"","#"+slides[page].id)}catch{}
+}
+function large(){
+ const image=current(), source=image.parentNode.querySelector("source");
+ img.src=source&&matchMedia(source.media).matches?source.srcset:image.src;
+ img.alt=image.alt;
+ if(!zoom.open)zoom.showModal();
+}
+addEventListener("resize",()=>{if(zoom.open)large();const copy=slides[page].querySelector(".text");copy.tabIndex=copy.scrollHeight>copy.clientHeight+1?0:-1;});
+$("#next").onclick=()=>show(page+1);
+$("#prev").onclick=()=>show(page-1);
+$("#indexButton").onclick=()=>{list.showModal();links[page].focus()};
+links.forEach((a,i)=>a.onclick=e=>{e.preventDefault();list.close();show(i)});
+let ignoreUntil=0;
+document.querySelectorAll(".see").forEach(b=>b.onclick=()=>{if(performance.now()>=ignoreUntil)large()});
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>b.closest("dialog").close());
+zoom.addEventListener("close",()=>{img.removeAttribute("src");slides[page].querySelector(".see").focus({preventScroll:true})});
+zoom.addEventListener("click",()=>{if(zoom.open&&performance.now()>=ignoreUntil)zoom.close()});
+list.addEventListener("click",e=>{if(e.target===list)list.close()});
+addEventListener("keydown",e=>{
+ if(list.open||e.metaKey||e.altKey||e.ctrlKey)return;
+ const key={ArrowRight:page+1,ArrowLeft:page-1,Home:0,End:n-1}[e.key];
+ if(key!=null){e.preventDefault();show(key)}
+});
+let start=null;
+for(const target of [scene,zoom]){
+ target.addEventListener("touchstart",e=>{
+   const p=e.touches.length===1?e.touches[0]:null;
+   start=p&&p.clientX>24&&p.clientX<innerWidth-24&&(window.visualViewport?.scale||1)<=1.01?p:null;
+ },{passive:true});
+ target.addEventListener("touchcancel",()=>start=null,{passive:true});
+ target.addEventListener("touchend",e=>{
+  if(!start||e.touches.length||!e.changedTouches.length)return;
+  const end=e.changedTouches[0],x=end.clientX-start.clientX,y=end.clientY-start.clientY;
+  start=null;
+  if(Math.abs(x)<48||Math.abs(x)<1.45*Math.abs(y))return;
+  ignoreUntil=performance.now()+280;show(page+(x<0?1:-1));
+ },{passive:true});
+}
+document.body.classList.add("ready");show(page);
+})();
+</script>
+<!-- Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+ -->
+</body></html>
