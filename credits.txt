@@ -451,15 +451,61 @@ Our modifications: folded batch normalization into convolution filters, quantize
    See the License for the specific language governing permissions and
    limitations under the License.
 
-Район Москвы. Улицы Бориса Галушкина и Новоалексеевская
+Алексеевский район Москвы. Улица Бориса Галушкина, Новоалексеевская и Маломосковская улицы
 
 © OpenStreetMap contributors. Open Database License 1.0. https://www.openstreetmap.org/copyright
 https://opendatacommons.org/licenses/odbl/1-0/
-Фрагмент карты на 2026-12-30. Геоданные обработаны для пешеходных маршрутов, дополнены адресами, организациями и растительностью. Для ограждений, опор и живых изгородей использованы дополнительные выборки Overpass за тот же день.
+Фрагмент карты на 2026-12-30. Геоданные обработаны для прогулок и поездок по району, дополнены адресами, организациями и растительностью. Для ограждений, опор и живых изгородей использованы дополнительные выборки Overpass за тот же день.
 Файл производной базы в формате JSON доступен по ссылке «Скачать базу карты» в разделе «Как гулять». База распространяется по ODbL 1.0.
 Фасады в игре нарисованы по доступным уличным фотографиям и описаниям домов. Детали и вывески могут отличаться. Все сделки, суммы, названия блюд, отзывы, сотрудники и сюжеты вымышлены.
 Фотографии в альбоме публикуются отдельно от картографических данных на условиях соответствующих лицензий. Для игры использованы уменьшенные копии. Год указывает время съёмки или публикации.
 
+Для «Движа района» созданы собственные модели машин, рисунки на стенах, трафареты, раскраска, уличные задания и звуковые эффекты. Пассажиры и их истории вымышлены. Адреса рисунков, тайников и прохождение трасс выбраны для игры. Правила движения, ремонтные работы и цены условные.
+
+Дом героя, улица Бориса Галушкина, 12. Вход и квартира выбраны для сюжета.
+https://yandex.com/maps/213/moscow/house/ulitsa_borisa_galushkina_12/Z04YcAJjQEcAQFtvfXRzcnRqbQ%3D%3D/inside/
+https://prawdom.ru/dom.php?hm=borisagalushkina77_12
+https://domdata.ru/dom/8061965
+https://domclick.ru/building/svao--alekseevskij--ulica-borisa-galushkina--12
+
+Дворы на Новоалексеевской, 15, 17 и 23, спортивные площадки, манеж «Родина»
+https://www.sobyanin.ru/blagoustroistvo-2024-severo-vostochnyi-administrativnyi-okrug
+https://gazeta-alekseevsky.ru/dvory-na-novoalekseevskoj-blagoustroyat-k-kontsu-avgusta/
+https://yandex.com/maps/213/moscow/house/novoalekseyevskaya_ulitsa_15/Z04YcANoSEMHQFtvfXRwcXljZQ%3D%3D/
+https://rodina.school/manezhi/alekseevskaya/
+https://yandex.com/maps/org/futbolny_manezh_rodina/232910421177/
+
+Маломосковская улица, комплекс «1147», благоустройство, здания и спорт
+https://archi.ru/russia/88651/slozhenie-rastuschego-goroda
+https://yandex.com/maps/213/moscow/house/malomoskovskaya_ulitsa_14/Z04YcANnT0ICQFtvfXRwc3tmZg%3D%3D/inside/
+https://gazeta-alekseevsky.ru/v-alekseevskom-rajone-prodolzhaetsya-kompleksnoe-blagoustrojstvo-ulitsy-malomoskovskaya/
+https://special.worldclass.ru/new/clubs/alekseevskaya
+https://openaddress.ru/77/77000000000178300
+https://openaddress.ru/77/77000000000201700
+
+Липовая аллея, Алексеевская горка и озеленение дворов. Данные о зелёных зонах, отдельных деревьях и рядах взяты из OpenStreetMap. Виды без подписи, часть деревьев и клумб добавлены для композиции.
+https://archi.ru/projects/russia/20342/obyekty-kulturnogo-naslediya-serebryanyi-fontan
+https://redeveloper.ru/redeveloperskie-proekty/realise_actual/zhk-serebryanyy-fontan-moskva-rossiya/
+https://yandex.com/maps/org/alekseyevskaya_gorka/196748900639/
+https://alekseevsky-mncpt.ru/2021/02/26/%D0%BE%D1%82%D1%87%D0%B5%D1%82-%D0%B3%D0%BB%D0%B0%D0%B2%D1%8B-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%8B-%D0%BC%D0%BE-%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9/
+https://alekseevsky-mncpt.ru/wp-content/uploads/2025/04/%D0%9E%D1%82%D1%87%D0%B5%D1%82-%D0%B3%D0%BB%D0%B0%D0%B2%D1%8B-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%8B.pdf#page=4
+
+Ракетный бульвар, Литературный сквер, морская площадка и водопровод
+https://zbulvar.ru/v-alekseevskom-sozdali-detskij-gorodok-s-raketoj-i-kartoj-zvyozdnogo-neba/
+https://vm.ru/news/1188643-morskaya-ploshadka-vpechatlila-malyshej-rajona
+https://vm.ru/society/918154-lyubiteli-literatury-poluchili-svoj-skver/amp
+https://archnadzor.ru/2020/11/09/spasti-akvapark/
+https://optimisty.com/alekseevski-1
+
+Вестибюли метро, остановки и маршруты. В игре показаны участки линий, цены и расписания игровые.
+https://artguide.ru/posts/832
+https://thecity.m24.ru/articles/15087
+https://transport.mos.ru/transport/schedule/route/141509731
+https://yandex.com/maps/213/moscow/stops/stop__9642715/
+https://yandex.com/maps/213/moscow/stops/stop__10007518/
+https://ru.wikiroutes.info/msk?routes=61647
+
+Фотографии в альбоме
 Gennady Grachev (2015). Moscow, Borisa Galushkina Street (20625324834).jpg
 https://commons.wikimedia.org/wiki/File:Moscow%2C_Borisa_Galushkina_Street_%2820625324834%29.jpg
 CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
