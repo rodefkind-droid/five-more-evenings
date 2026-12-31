@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ru">
-  <head><meta name="release" content="35b1dd2c9563db"><link rel="preload" href="./assets/cover-BrmwAZy_.webp" as="image" type="image/webp" fetchpriority="high"><link rel="preload" href="./assets/plaques-B3dlKVye.webp" as="image" type="image/webp" fetchpriority="high">
+  <head><meta name="release" content="b48ef9a3470709"><link rel="preload" href="./assets/cover-BrmwAZy_.webp" as="image" type="image/webp" fetchpriority="high"><link rel="preload" href="./assets/plaques-B3dlKVye.webp" as="image" type="image/webp" fetchpriority="high">
     <meta charset="utf-8" />
     <meta
       name="viewport"
@@ -12,24 +12,24 @@
     <title>Ещё пять минут</title>
     <meta
       name="description"
-      content="Пятый этаж, первые ключи и целый вечер впереди. Обустрой комнату, загляни к Сане, закажи ночной перекус и досними «Девятку». Игра для взрослых."
+      content="Пятый этаж, первые ключи и целый вечер впереди. Обживай квартиру, гуляй по Москве, знакомься, открывай своё дело и досними «Девятку». Игра для взрослых."
     />
     <meta name="robots" content="noindex, nofollow" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./icon192.png" />
     <link rel="apple-touch-icon" href="./apple.png" />
-    <script type="module" crossorigin src="./assets/index-5p_SC76v.js"></script>
+    <script type="module" crossorigin src="./assets/index-Xw9iXSd1.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/webgl-BuhBr87j.js">
-    <link rel="modulepreload" crossorigin href="./assets/library-z-79QN0q.js">
+    <link rel="modulepreload" crossorigin href="./assets/library-DpZGVgPF.js">
     <link rel="modulepreload" crossorigin href="./assets/actors-CI87oH60.js">
-    <link rel="modulepreload" crossorigin href="./assets/home-CdLROfl3.js">
+    <link rel="modulepreload" crossorigin href="./assets/home-DWSq_r9p.js">
     <link rel="modulepreload" crossorigin href="./assets/script-DL8ObmyO.js">
     <link rel="modulepreload" crossorigin href="./assets/winter-Qkv6099r.js">
-    <link rel="modulepreload" crossorigin href="./assets/apartments-DX9Y5OCG.js">
-    <link rel="modulepreload" crossorigin href="./assets/hearts-DbDnUkme.js">
-    <link rel="modulepreload" crossorigin href="./assets/objects-CrND2LyA.js">
+    <link rel="modulepreload" crossorigin href="./assets/apartments-qaPvqyw_.js">
+    <link rel="modulepreload" crossorigin href="./assets/hearts-DC5gvw5N.js">
+    <link rel="modulepreload" crossorigin href="./assets/objects-DwwGuJa4.js">
     <link rel="modulepreload" crossorigin href="./assets/mixer-BRGkhwPs.js">
-    <link rel="stylesheet" crossorigin href="./assets/style-FUaQj4Ok.css">
+    <link rel="stylesheet" crossorigin href="./assets/style-CcpGStcu.css">
   </head>
   <body data-mode="front">
     <svg
@@ -60,17 +60,17 @@
           id="world"
           aria-label="Трёхмерная комната. Коснись пола, чтобы идти. Клавиши WASD и стрелки тоже двигают героя. Потяни, чтобы повернуть комнату."
         ></canvas>
-        <div id="needs"></div>
-        <div id="nySignal" hidden></div>
+        <div id="wayOut"></div>
+        <div id="inside"><div id="toHome"></div></div>
         <div id="rightDock"><button
           id="deckBtn"
           data-do="music"
           aria-label="Музыка. Открыть магнитофон"
           aria-haspopup="dialog"
         ></button></div>
-        <div id="pickup" hidden><kbd>Пробел</kbd><b></b><span class="nextPick"><kbd>Q</kbd>Ещё</span><span class="goQuick"><kbd>E</kbd>Кайфануть</span></div>
+        <div id="pickup" hidden><kbd>Пробел</kbd><b></b><span class="nextPick"><kbd>Q</kbd>Сменить</span><span class="goQuick"><kbd>E</kbd>Кайфануть</span></div>
         <div class="tools" id="tools"></div>
-        <div id="outlet"></div><div id="bigActions"></div>
+        <div id="bigActions"></div>
         <div id="stick" aria-hidden="true"><i></i></div>
         <div id="loading">Поднимаю жалюзи…</div>
       </div>
@@ -84,10 +84,10 @@
             aria-keyshortcuts="E"
             aria-haspopup="dialog"
           >
-            <i aria-hidden="true"></i><span>КАЙФАНУТЬ</span>
+            <i aria-hidden="true"></i><span>Кайфануть</span>
           </button>
         </div>
-        <nav></nav>
+        <nav aria-label="Занятия в комнате"></nav>
       </footer>
     </main>
     <dialog aria-labelledby="title"><div id="sheet"></div></dialog>
