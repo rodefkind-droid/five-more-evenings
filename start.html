@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+  <head><meta name="release" content="54b8750591eecd"><link rel="preload" href="./assets/cover-BrmwAZy_.webp" as="image" type="image/webp" fetchpriority="high"><link rel="preload" href="./assets/plaques-B3dlKVye.webp" as="image" type="image/webp" fetchpriority="high"><meta name="build" content="9" />
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0c191a" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Пять минут" />
+    <title>Ещё пять минут</title>
+    <meta
+      name="description"
+      content="Пятый этаж, первые ключи и целый вечер впереди. Обживай квартиру, гуляй по Москве, знакомься, открывай своё дело и досними «Девятку». Игра для взрослых."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon192.png" />
+    <link rel="apple-touch-icon" href="./apple.png" />
+    <script type="module" crossorigin src="./assets/index-wa268Z13.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/webgl-BicVmt6T.js">
+    <link rel="modulepreload" crossorigin href="./assets/library-DCgQj_Ic.js">
+    <link rel="modulepreload" crossorigin href="./assets/actors-DXgZbaZb.js">
+    <link rel="modulepreload" crossorigin href="./assets/home-DA7fvtWh.js">
+    <link rel="modulepreload" crossorigin href="./assets/script-DL8ObmyO.js">
+    <link rel="modulepreload" crossorigin href="./assets/winter-Qkv6099r.js">
+    <link rel="modulepreload" crossorigin href="./assets/apartments-DKlDmvmE.js">
+    <link rel="modulepreload" crossorigin href="./assets/hearts-BlDEiqDI.js">
+    <link rel="modulepreload" crossorigin href="./assets/objects-qD2z_QCk.js">
+    <link rel="modulepreload" crossorigin href="./assets/mixer-CO83ICu7.js">
+    <link rel="stylesheet" crossorigin href="./assets/style-C8YPXaeZ.css">
+  </head>
+  <body data-mode="front">
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="0"
+      height="0"
+      style="position: absolute"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <defs>
+        <filter id="edgeInk" color-interpolation-filters="sRGB">
+          <feComponentTransfer>
+            <feFuncA type="linear" slope="4" intercept="-2.72" />
+          </feComponentTransfer>
+        </filter>
+      </defs>
+    </svg>
+    <section id="front" aria-label="Главное меню"></section>
+    <section id="story" aria-label="История переезда" hidden></section>
+    <section id="task" aria-label="Крупный план" hidden></section>
+    <section id="locate" aria-label="Поставить вещь" hidden></section>
+    <div id="enroute" role="status" hidden></div>
+    <main>
+      <header id="hud"></header>
+      <div id="set">
+        <canvas
+          id="world"
+          aria-label="Трёхмерная комната. Коснись пола, чтобы идти. Клавиши WASD и стрелки тоже двигают героя. Потяни, чтобы повернуть комнату."
+        ></canvas>
+        <div id="wayOut"></div>
+        <div id="inside"><div id="toHome"></div></div>
+        <div id="rightDock"><button
+          id="deckBtn"
+          data-do="music"
+          aria-label="Музыка. Открыть магнитофон"
+          aria-haspopup="dialog"
+        ></button></div>
+        <div id="pickup" hidden><kbd>Пробел</kbd><b></b><span class="nextPick"><kbd>Q</kbd>Сменить</span><span class="goQuick"><kbd>E</kbd>Кайфануть</span></div>
+        <div class="tools" id="tools"></div>
+        <div id="bigActions"></div>
+        <div id="stick" aria-hidden="true"><i></i></div>
+        <div id="loading">Поднимаю жалюзи…</div>
+      </div>
+      <footer>
+        <div id="roomLead">
+          <div id="hint"></div>
+          <button
+            type="button"
+            id="quick"
+            data-do="quick"
+            aria-keyshortcuts="E"
+            aria-haspopup="dialog"
+          >
+            <i aria-hidden="true"></i><span>Кайфануть</span>
+          </button>
+        </div>
+        <nav aria-label="Занятия в комнате"></nav>
+      </footer>
+    </main>
+    <dialog aria-labelledby="title"><div id="sheet"></div></dialog>
+    <div aria-hidden="true" class="medalSheets">
+      <i class="pin series0"></i><i class="pin series1"></i
+      ><i class="pin series2"></i><i class="pin series3"></i>
+    </div>
+    <div id="notice" role="status"></div>
+    <input hidden type="file" id="load" accept=".json,.glb" />
+  </body>
+</html>
